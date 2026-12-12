@@ -1856,7 +1856,7 @@ const today = () => dkey(new Date());
 
 /* ---------- saved progress (this device only) ---------- */
 const KEY = 'recall-rocket-v1';
-const qrFresh = () => ({ h: {}, miss: [], tu: 0, tuc: 0, bon: 0, bonc: 0, set: { speed: 3, ans: 12, bonus: true, voice: true, v2: true, voiceURI: '' } });
+const qrFresh = () => ({ h: {}, miss: [], tu: 0, tuc: 0, bon: 0, bonc: 0, set: { speed: 3, ans: 12, bonus: true, voice: true, v2: true, voiceURI: '', vgood: '', vbad: [] } });
 const normQR = () => { S.qr = Object.assign(qrFresh(), S.qr || {}); S.qr.set = Object.assign(qrFresh().set, S.qr.set || {}); if (!S.qr.set.v2) { S.qr.set.voice = true; S.qr.set.v2 = true; } };
 const fresh = () => ({ qr: qrFresh(), xp: 0, ans: 0, ok: 0, days: {}, cards: {}, topics: {}, best: {}, miss: [], decks: [], set: { sound: true, sprint: 60, goal: 30 } });
 let S = fresh();
@@ -2377,6 +2377,7 @@ function qrRead() {
   if (S.qr.set.voice) (builtinOn() ? qrBuiltin(0) : qrSpeak(0));
   qrT = setInterval(() => {
     if (sess !== my || sess.phase !== 'read' || sess.boundary) return;
+    if (sess.voiceBusy && !sess.voiceStarted) return;
     if (sess.shown < sess.words.length) { sess.shown++; qrPaint(); }
     if (sess.shown >= sess.words.length) {
       clearInterval(qrT); qrT = null;
@@ -2391,6 +2392,7 @@ function qrRead() {
 let qrUtter = null;
 const SILENT = 'data:audio/wav;base64,UklGRrQBAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YZABAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA';
 const qrRate = () => Math.max(.6, Math.min(1.8, S.qr.set.speed / 2.6));
+const CROS = /CrOS/.test(navigator.userAgent);
 const V = {
   ok: 'speechSynthesis' in window, voices: [], voice: null,
   load() {
@@ -2399,10 +2401,20 @@ const V = {
     vs.sort((a, b) => this.rank(a) - this.rank(b) || a.name.localeCompare(b.name));
     this.voices = vs;
     const want = S.qr.set.voiceURI;
-    this.voice = (want && want !== 'builtin' && vs.find(v => v.voiceURI === want)) || this.best(vs) || null;
+    const good = S.qr.set.vgood, bad = new Set(S.qr.set.vbad || []);
+    this.voice = (want && want !== 'builtin' && vs.find(v => v.voiceURI === want)) || (good && vs.find(v => v.voiceURI === good)) || this.best(vs.filter(v => !bad.has(v.voiceURI))) || null;
   },
   rank(v) {
     const n = v.name, us = /en[-_]US/i.test(v.lang) ? 0 : .5;
+    if (CROS) {
+      // Chromebooks list "Natural" voices that only work after they're installed in Settings, so try them last.
+      if (/Google US English/i.test(n)) return 0;
+      if (/Chrome ?OS/i.test(n) && !/Natural/i.test(n)) return 1 + us;
+      if (/Android|-x-[a-z0-9]+-(local|network)/i.test(n)) return 2 + us;
+      if (/eSpeak/i.test(n)) return 9;
+      if (/Natural/i.test(n)) return 4 + us;
+      return 3 + us;
+    }
     if (/Premium/i.test(n)) return 0 + us;
     if (/Natural/i.test(n)) return 1 + us;
     if (/Enhanced/i.test(n)) return 2 + us;
@@ -2422,6 +2434,53 @@ function mkU(text) {
   u.rate = qrRate(); qrUtter = u; return u;
 }
 const devCancel = () => { try { if (V.ok) speechSynthesis.cancel(); } catch (e) {} };
+/* Voices to try, best first: the one picked in the Voice list, the one that worked last time, then the ranked
+   list without voices that already failed here, then the browser's default. */
+function voiceOrder() {
+  const set = S.qr.set, bad = new Set(set.vbad || []), out = [];
+  const add = v => { if (v && !out.includes(v)) out.push(v); };
+  if (set.voiceURI && set.voiceURI !== 'builtin') add(V.voices.find(v => v.voiceURI === set.voiceURI));
+  if (set.vgood) add(V.voices.find(v => v.voiceURI === set.vgood));
+  V.voices.filter(v => !bad.has(v.voiceURI)).forEach(add);
+  out.push(null);
+  return out;
+}
+const markBad = v => {
+  if (!v) return;
+  const set = S.qr.set; set.vbad = (set.vbad || []).filter(x => x !== v.voiceURI).concat(v.voiceURI).slice(-60);
+  if (set.vgood === v.voiceURI) set.vgood = '';
+  save();
+};
+/* Speaks text. If a voice hasn't started after a few seconds, it's skipped (and remembered as not working)
+   and the next voice is tried, up to 4 per call. h: { start(voice), boundary(e), end(), fail(), alive() } */
+function vSay(text, h) {
+  const list = voiceOrder();
+  const attempt = i => {
+    if (h.alive && !h.alive()) return;
+    if (i >= list.length || i >= 4) { if (h.fail) h.fail(); return; }
+    const v = list[i], u = new SpeechSynthesisUtterance(text);
+    if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
+    u.rate = qrRate(); qrUtter = u;
+    let started = false, dead = false;
+    const giveUp = () => { if (started || dead) return; dead = true; markBad(v); devCancel(); setTimeout(() => attempt(i + 1), 120); };
+    const wait = setTimeout(giveUp, v && !v.localService ? 4000 : 3000);
+    u.onstart = () => {
+      if (dead) return; started = true; clearTimeout(wait);
+      V.voice = v;
+      if (v && S.qr.set.vgood !== v.voiceURI) { S.qr.set.vgood = v.voiceURI; save(); }
+      if (h.start) h.start(v);
+    };
+    u.onboundary = e => { if (!dead && h.boundary) h.boundary(e); };
+    u.onend = () => { if (dead) return; dead = true; clearTimeout(wait); if (h.end) h.end(); };
+    u.onerror = e => {
+      if (dead) return;
+      if (!started && !/interrupted|canceled/.test(e && e.error || '')) { clearTimeout(wait); giveUp(); return; }
+      dead = true; clearTimeout(wait); if (h.end) h.end();
+    };
+    try { speechSynthesis.resume(); speechSynthesis.speak(u); } catch (e) { clearTimeout(wait); giveUp(); }
+  };
+  attempt(0);
+}
 function fillVoices() {
   const sel = document.getElementById('q-voiceuri'); if (!sel) return;
   if (!V.voices.length) V.load();
@@ -2511,31 +2570,43 @@ function qrSpeak(from) {
   let cur = [], start = from;
   words.forEach((w, i) => { cur.push(w); if (/[.?!]["”’)]*$/.test(w) || i === words.length - 1) { chunks.push({ text: cur.join(' '), start }); start += cur.length; cur = []; } });
   Object.assign(sess, { voiceBusy: true, boundary: false, voiceStarted: false, voiceFail: false });
+  const live = () => sess === my && sess.phase === 'read' && sess.voiceBusy;
   const say = k => {
-    if (sess !== my || sess.phase !== 'read' || !sess.voiceBusy) return;
+    if (!live()) return;
     if (k >= chunks.length) return qrReadDone(my);
-    const ch = chunks[k], u = mkU(ch.text);
+    const ch = chunks[k];
     let finished = false, guard = null;
-    const fin = () => { if (finished) return; finished = true; clearTimeout(guard); if (sess !== my) return; if (sess.boundary && sess.phase === 'read') { sess.shown = Math.max(sess.shown, ch.start + ch.text.split(/\s+/).length); qrPaint(); } setTimeout(() => say(k + 1), 60); };
-    u.onstart = () => { if (sess === my) { sess.voiceStarted = true; qrNote(''); } };
-    u.onboundary = e => {
-      if (sess !== my || sess.phase !== 'read' || (e.name && e.name !== 'word')) return;
-      sess.boundary = true;
-      const n = ch.start + ch.text.slice(0, e.charIndex + 1).trim().split(/\s+/).length;
-      if (n > sess.shown) { sess.shown = Math.min(n, sess.words.length); qrPaint(); }
+    const fin = () => {
+      if (finished) return; finished = true; clearTimeout(guard);
+      if (sess !== my) return;
+      if (sess.phase === 'read') { sess.shown = Math.max(sess.shown, ch.start + ch.text.split(/\s+/).length); qrPaint(); }
+      setTimeout(() => say(k + 1), 60);
     };
-    u.onend = fin; u.onerror = fin;
-    guard = setTimeout(fin, 5000 + ch.text.length * 110 / qrRate());
-    try { speechSynthesis.speak(u); } catch (e) { fin(); }
-    if (k === 0) setTimeout(() => { if (sess === my && sess.phase === 'read' && sess.voiceBusy && !sess.voiceStarted) { devCancel(); qrVoiceOff(my, NOSOUND); } }, 4000);
+    vSay(ch.text, {
+      alive: live,
+      start: () => {
+        if (sess !== my) return;
+        sess.voiceStarted = true; qrNote('');
+        guard = setTimeout(fin, 5000 + ch.text.length * 110 / qrRate());
+      },
+      boundary: e => {
+        if (sess !== my || sess.phase !== 'read' || (e.name && e.name !== 'word')) return;
+        sess.boundary = true;
+        const n = ch.start + ch.text.slice(0, e.charIndex + 1).trim().split(/\s+/).length;
+        if (n > sess.shown) { sess.shown = Math.min(n, sess.words.length); qrPaint(); }
+      },
+      end: fin,
+      fail: () => { if (sess === my) qrVoiceOff(my, NOSOUND); }
+    });
   };
+  if (!sess.voiceStarted) qrNote('Starting the voice…');
   devCancel(); setTimeout(() => say(0), 80);
 }
 function qrSayAll(text) {
   if (!S.qr.set.voice) return;
   const my = sess;
   if (builtinOn()) { ttsLoad().then(() => { if (sess === my && sess.phase === 'answer') { const bf = ttsWav(text); if (bf) playWav(bf, my, null, null); } }).catch(() => {}); return; }
-  devCancel(); setTimeout(() => { if (sess === my && sess.phase === 'answer') try { speechSynthesis.speak(mkU(text)); } catch (e) {} }, 80);
+  devCancel(); setTimeout(() => { if (sess === my && sess.phase === 'answer') vSay(text, { alive: () => sess === my && sess.phase === 'answer' }); }, 80);
 }
 /* "Test sound" on the Quick Recall page */
 function qrTest() {
@@ -2551,12 +2622,12 @@ function qrTest() {
       .catch(() => msg('The built-in voice could not load. Check the internet connection and try again.'));
     return;
   }
-  let started = false;
-  try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u); } catch (e) {}
-  setTimeout(() => {
-    try { const u = mkU(line); u.onstart = () => { started = true; msg(`Playing your device's voice: ${V.voice ? V.voice.name : 'default voice'}. ${V.voices.length} English voices found.`); }; speechSynthesis.speak(u); } catch (e) {}
-    setTimeout(() => { if (!started) msg(`Your device's voice didn't play here (${V.voices.length} English voices found). Turn the volume up and check the silent switch. If it stays quiet, open the page in Safari or Chrome.`); }, 3500);
-  }, 150);
+  devCancel();
+  msg('Finding a voice that works on this device…');
+  setTimeout(() => vSay(line, {
+    start: v => { msg(`Playing: ${v ? v.name : 'the default voice'} (${V.voices.length} English voices found). If you hear nothing, turn the volume up.`); fillVoices(); },
+    fail: () => msg(`None of the voices tried would play here (${V.voices.length} English voices found). Click Test sound again to try more voices, or pick one in the Voice list.` + (CROS ? ' On a Chromebook, you can also check Settings › Accessibility › Text-to-speech.' : ''))
+  }), 150);
 }
 function qrToggleVoice(btn) {
   S.qr.set.voice = !S.qr.set.voice; save();
@@ -2869,7 +2940,7 @@ app.addEventListener('change', e => {
   if (id === 'q-ans') { S.qr.set.ans = +e.target.value; save(); return; }
   if (id === 'q-bonus') { S.qr.set.bonus = e.target.checked; save(); return; }
   if (id === 'q-voice') { S.qr.set.voice = e.target.checked; save(); if (S.qr.set.voice) qrTest(); else { try { speechSynthesis.cancel(); } catch (x) {} const m = document.getElementById('q-test-msg'); if (m) m.textContent = ''; } return; }
-  if (id === 'q-voiceuri') { S.qr.set.voiceURI = e.target.value; V.load(); save(); qrTest(); return; }
+  if (id === 'q-voiceuri') { S.qr.set.voiceURI = e.target.value; S.qr.set.vbad = (S.qr.set.vbad || []).filter(x => x !== e.target.value); V.load(); save(); qrTest(); return; }
   if (id === 's-sound') S.set.sound = e.target.checked;
   else if (id === 's-sprint') S.set.sprint = +e.target.value;
   else if (id === 's-goal') S.set.goal = +e.target.value;
