@@ -7,3 +7,4 @@ OUT=$(mktemp -d)
 javac -nowarn -d "$OUT" $(find tools/checker/src -name "*.java")
 java -cp "$OUT" PackCheck tools/checker/content.json feed/index.json
 rm -rf "$OUT"
+node tools/webcheck.js
