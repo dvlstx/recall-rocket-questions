@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "packs": [
+  {
+   "id": "2026-12-11",
+   "url": "packs/2026-12-11.json",
+   "count": 39,
+   "title": "First pack: December 2026"
+  }
+ ]
+}

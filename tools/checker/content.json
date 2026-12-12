@@ -1,0 +1,1571 @@
+{
+ "version": 1,
+ "decks": {
+  "math": [
+   {
+    "id": "vocab",
+    "name": "Math vocabulary",
+    "desc": "Words every 6th grader uses",
+    "ask": "t",
+    "rev": 0.3,
+    "pt": "{d}",
+    "ptl": "Which math word matches?",
+    "pd": "What does “{t}” mean?",
+    "items": "sum | The answer to an addition problem | ~7 + 5 = 12, so 12 is the sum\ndifference | The answer to a subtraction problem | ~12 − 5 = 7, so 7 is the difference\nproduct | The answer to a multiplication problem | ~6 × 4 = 24, so 24 is the product\nquotient | The answer to a division problem | ~20 ÷ 4 = 5, so 5 is the quotient\nfactor | A number that divides evenly into another number | ~3 is a factor of 12\nmultiple | The result of multiplying a number by a whole number | ~12, 18, and 24 are multiples of 6\nprime number | A whole number greater than 1 with exactly two factors, 1 and itself | ~2, 3, 5, 7, 11, 13\ncomposite number | A whole number greater than 1 with more than two factors | ~4, 6, 8, 9, 10, 12\nGCF | The greatest factor that two numbers share | ~The GCF of 12 and 18 is 6\nLCM | The smallest multiple that two numbers share | ~The LCM of 4 and 6 is 12\nnumerator | The top number of a fraction | ~In 3/4, the numerator is 3\ndenominator | The bottom number of a fraction | ~In 3/4, the denominator is 4\nreciprocal | A number flipped so that it times the original equals 1 | ~The reciprocal of 2/3 is 3/2\nratio | A comparison of two quantities | ~3 : 4, 3 to 4, or 3/4\nrate | A ratio that compares quantities with different units | ~150 miles in 3 hours\nunit rate | A rate for one unit of something | ~50 miles per hour\npercent | A ratio that compares a number to 100 | ~45% means 45 out of 100\ninteger | A whole number or its opposite | ~… −2, −1, 0, 1, 2 …\nabsolute value | A number's distance from zero | ~|−6| = 6\nopposites | Two numbers the same distance from 0 on opposite sides | ~5 and −5\nrational number | A number that can be written as a fraction of two integers | ~1/2, −3, 0.75\nvariable | A letter or symbol that stands for an unknown number | ~In 3x + 2, x is the variable\ncoefficient | The number multiplied by a variable | ~In 7y, 7 is the coefficient\nconstant | A term that is just a number, with no variable | ~In 3x + 2, 2 is the constant\nterm | A number, a variable, or their product, separated by + or − | ~3x + 2 has two terms\nexpression | Numbers, variables, and operations with no equal sign | ~4n − 1\nequation | A math sentence saying two expressions are equal | ~2x + 1 = 9\ninequality | A math sentence that compares with <, >, ≤, or ≥ | ~x + 3 > 7\nexponent | Tells how many times to multiply the base by itself | ~In 5³, 3 is the exponent\nbase | The number being multiplied in a power | ~In 5³, 5 is the base\ndistributive property | Multiplying a number by a sum is the same as multiplying it by each addend | ~3(x + 4) = 3x + 12\ncommutative property | Changing the order does not change a sum or product | ~4 + 9 = 9 + 4\nassociative property | Changing the grouping does not change a sum or product | ~(2 + 3) + 4 = 2 + (3 + 4)\nmean | The average: add the values and divide by how many there are | ~The mean of 2, 4, 9 is 5\nmedian | The middle value when the data are in order | ~The median of 1, 3, 8 is 3\nmode | The value that occurs most often | ~The mode of 2, 5, 5, 7 is 5\nrange | The greatest value minus the least value | ~The range of 3, 9, 12 is 9\noutlier | A value far away from the rest of the data | ~In 4, 5, 5, 6, 30, the outlier is 30\narea | The number of square units that cover a surface | ~Measured in square units, like cm²\nperimeter | The distance around a figure | ~Add up all the side lengths\nvolume | The number of cubic units that fill a solid | ~V = l × w × h, measured in cubic units\nsurface area | The total area of all the faces of a solid | ~A cube has 6 equal faces\nnet | A flat pattern that folds into a 3-D figure | ~A cube's net is 6 squares\nquadrant | One of the four sections of the coordinate plane | ~Quadrant I has (+, +)\norigin | The point (0, 0) where the axes cross | ~Where the x-axis meets the y-axis\nordered pair | A pair of numbers (x, y) that names a point | ~(3, −2)\nopen circle | On a number line, shows that a value is NOT included | ~Used for < and >\nclosed circle | On a number line, shows that a value IS included | ~Used for ≤ and ≥\npolygon | A closed flat figure made of straight sides | ~Triangle, pentagon, hexagon\nstatistical question | A question that expects answers that vary | ~How many hours do 6th graders sleep?"
+   }
+  ],
+  "sci": [
+   {
+    "id": "matter",
+    "name": "Matter & energy",
+    "desc": "Atoms, states of matter, heat",
+    "ask": "t",
+    "rev": 0.25,
+    "pt": "{d}",
+    "ptl": "Name the science word",
+    "pd": "What does “{t}” mean?",
+    "items": "atom | The smallest unit of an element that keeps that element's properties\nelement | A pure substance made of only one kind of atom\nmolecule | Two or more atoms bonded together\ncompound | A substance made of two or more different elements chemically combined\nmixture | Substances mixed together but not chemically combined\nproton | A positively charged particle in an atom's nucleus\nneutron | A particle with no charge in an atom's nucleus\nelectron | A negatively charged particle that moves around the nucleus\nnucleus | The dense center of an atom, made of protons and neutrons\nsolid | Matter with a definite shape and a definite volume\nliquid | Matter with a definite volume but no definite shape\ngas | Matter with no definite shape and no definite volume\nmelting | Change from solid to liquid\nfreezing | Change from liquid to solid\nevaporation | Change from liquid to gas\ncondensation | Change from gas to liquid\nsublimation | Change from solid directly to gas\nthermal energy | The total energy of motion of all the particles in a substance\ntemperature | A measure of the average motion of the particles in a substance\nheat | Thermal energy moving from a warmer object to a cooler one\nconduction | Heat moving through direct contact\nconvection | Heat moving through currents in a liquid or gas\nradiation | Energy moving as waves, like sunlight\nkinetic energy | Energy of motion\npotential energy | Stored energy due to position or condition\nphysical change | A change in size, shape, or state that does not make a new substance\nchemical change | A change that makes a new substance, like burning or rusting\nsynthetic material | A material people make from natural resources using chemistry, like plastic or nylon\nnatural resource | A material from Earth that people use, like water, wood, or oil\ndensity | How much mass is packed into a certain volume\nmass | The amount of matter in an object\nvolume | The amount of space an object takes up\nperiodic table | The chart that organizes all the known elements\nWhen particles gain thermal energy, they… | Move faster | Move slower; Stop moving; Shrink\nWater freezes at what temperature in Celsius? | 0 °C | 32 °C; 100 °C; 10 °C\nWater boils at sea level at what temperature in Celsius? | 100 °C | 212 °C; 0 °C; 50 °C\nIron rusting is an example of a… | Chemical change | Physical change; Mixture; State of matter\nIce melting is an example of a… | Physical change | Chemical change; Compound; Synthetic material\nH₂O (water) is a… | Compound | Element; Mixture; Single atom\nPlastic, nylon, and medicines made in labs are examples of… | Synthetic materials | Natural elements; Mixtures of gases; Fossils"
+   },
+   {
+    "id": "forces",
+    "name": "Forces & motion",
+    "desc": "Newton's laws, friction, speed",
+    "ask": "t",
+    "rev": 0.25,
+    "pt": "{d}",
+    "ptl": "Name the science word",
+    "pd": "What does “{t}” mean?",
+    "items": "force | A push or a pull on an object\nnewton | The unit used to measure force\ngravity | The force of attraction between objects that have mass\nfriction | A force that opposes motion between surfaces that touch\nbalanced forces | Forces that cancel out, so motion does not change\nunbalanced forces | Forces that do not cancel out, so motion changes\nnet force | The overall force on an object when all forces are added together\ninertia | An object's resistance to a change in its motion\nweight | The force of gravity pulling on an object's mass\nspeed | Distance traveled divided by time\nvelocity | Speed in a certain direction\nacceleration | The rate at which velocity changes\nNewton's first law | An object keeps doing what it is doing unless an unbalanced force acts on it\nNewton's second law | Force equals mass times acceleration (F = m × a)\nNewton's third law | For every action force there is an equal and opposite reaction force\nmomentum | Mass times velocity; how hard it is to stop a moving object\ncollision | When two objects run into each other and push on each other\nair resistance | Friction from air pushing against a moving object\ncontact force | A force that acts only when objects touch, like friction\nnon-contact force | A force that acts at a distance, like gravity or magnetism\nmagnetism | The force of attraction or repulsion between magnets\nThe same push is given to a light cart and a heavy cart. Which speeds up more? | The light cart | The heavy cart; They speed up the same; Neither one moves\nA car travels 120 miles in 2 hours. What is its average speed? | 60 miles per hour | 240 miles per hour; 120 miles per hour; 30 miles per hour\nYou push on a wall and the wall pushes back on you. Which law is this? | Newton's third law | Newton's first law; Newton's second law; The law of gravity\nWhy does a ball rolling across grass slow down and stop? | Friction slows it | It runs out of mass; Inertia pulls it back; Gravity pushes it sideways\nWhich has more inertia? | A bowling ball | A tennis ball; A feather; A ping-pong ball\nHow do you find speed? | Distance ÷ time | Time ÷ distance; Distance × time; Mass × time\nIn a crash, why do seat belts protect you? | They stop your body from continuing forward | They make the car lighter; They turn off gravity; They make you go faster"
+   },
+   {
+    "id": "eco",
+    "name": "Ecosystems",
+    "desc": "Food webs, energy, relationships",
+    "ask": "t",
+    "rev": 0.25,
+    "pt": "{d}",
+    "ptl": "Name the science word",
+    "pd": "What does “{t}” mean?",
+    "items": "ecosystem | All the living and nonliving things that interact in an area\nbiotic factor | A living part of an ecosystem, like plants and animals\nabiotic factor | A nonliving part of an ecosystem, like water, sunlight, or soil\nproducer | An organism that makes its own food, usually by photosynthesis\nconsumer | An organism that gets energy by eating other organisms\ndecomposer | An organism that breaks down dead things and returns nutrients to the soil\nherbivore | A consumer that eats only plants\ncarnivore | A consumer that eats only animals\nomnivore | A consumer that eats both plants and animals\nscavenger | A consumer that eats animals that are already dead\nfood chain | One path of energy moving from one organism to the next\nfood web | Many connected food chains in an ecosystem\nenergy pyramid | A diagram showing that energy decreases at each feeding level\nphotosynthesis | How plants use sunlight, water, and carbon dioxide to make sugar and oxygen\npredator | An animal that hunts other animals for food\nprey | An animal that is hunted and eaten\ncompetition | When organisms struggle for the same limited resources\nsymbiosis | A close, long-term relationship between two different species\nmutualism | A relationship where both organisms benefit | #rel\ncommensalism | A relationship where one benefits and the other is not affected | #rel\nparasitism | A relationship where one benefits and the other is harmed | #rel\npopulation | All the members of one species living in an area\ncommunity | All the different populations living together in an area\nhabitat | The place where an organism lives and gets what it needs\nniche | An organism's role or job in its ecosystem\nlimiting factor | Anything that keeps a population from growing larger, like food or space\ncarrying capacity | The largest population an environment can support\nAbout how much energy passes up to the next level of an energy pyramid? | About 10% | About 50%; About 90%; All of it\nIn a food chain, the arrows point… | In the direction energy flows | From the eater to what was eaten; Toward the producer; From big animals to small ones\nWhere does almost all the energy in a food web start? | The Sun | The soil; Decomposers; Water\nA bee drinks nectar and spreads pollen for a flower. This is… | Mutualism | Parasitism; Commensalism; Competition\nA tick feeding on a dog is… | Parasitism | Mutualism; Commensalism; Competition\nBarnacles ride on a whale, and the whale is not affected. This is… | Commensalism | Mutualism; Parasitism; Predation\nA drought kills many plants. The rabbit population will most likely… | Decrease | Increase; Stay exactly the same; Double\nMushrooms and many bacteria are… | Decomposers | Producers; Herbivores; Predators"
+   },
+   {
+    "id": "space",
+    "name": "Earth, Sun & Moon",
+    "desc": "Seasons, phases, the solar system",
+    "ask": "t",
+    "rev": 0.25,
+    "pt": "{d}",
+    "ptl": "Name the science word",
+    "pd": "What does “{t}” mean?",
+    "items": "rotation | Earth spinning on its axis, which causes day and night\nrevolution | One trip of Earth around the Sun, which takes about 365¼ days\naxis | The imaginary line through the poles that Earth spins around\norbit | The curved path of one object around another in space\nmoon phases | The changing shapes of the lit part of the Moon that we see\nnew moon | The phase when the lit side faces away from Earth, so we see no Moon\nfull moon | The phase when we see the whole lit side of the Moon\nwaxing | When the lit part of the Moon we see is growing | #wax\nwaning | When the lit part of the Moon we see is shrinking | #wax\nsolar eclipse | When the Moon passes between the Sun and Earth and blocks sunlight\nlunar eclipse | When Earth passes between the Sun and Moon and its shadow falls on the Moon\ntides | The daily rise and fall of the ocean, caused mostly by the Moon's gravity\nsolstice | The day with the most or least daylight of the year\nequinox | A day when daylight and darkness are about equal everywhere\nsolar system | The Sun and everything that orbits it\ngalaxy | A huge system of billions of stars, gas, and dust, like the Milky Way\nstar | A huge ball of hot gas that makes its own light\nplanet | A large round body that orbits a star and has cleared its path\nasteroid | A rocky object orbiting the Sun, mostly between Mars and Jupiter\ncomet | A ball of ice and dust that grows a glowing tail near the Sun\nastronomical unit | The average distance from Earth to the Sun, about 93 million miles\nlight-year | The distance light travels in one year\nWhat causes Earth's seasons? | The tilt of Earth's axis | Earth's distance from the Sun; The Moon's gravity; Earth's rotation\nWhat causes day and night? | Earth's rotation | Earth's revolution; The Moon's orbit; Earth's tilt\nAbout how long does the Moon take to go through all its phases? | About 29.5 days | About 7 days; About 365 days; About 24 hours\nWhich planet is closest to the Sun? | Mercury | Venus; Mars; Earth\nWhich planet is the largest? | Jupiter | Saturn; Neptune; Earth\nWhich planet is called the Red Planet? | Mars | Jupiter; Venus; Mercury\nWhich planet is famous for its bright rings? | Saturn | Mars; Mercury; Venus\nWhat keeps the Moon in orbit around Earth? | Gravity | Friction; Magnetism; Wind\nThe Sun is a… | Star | Planet; Comet; Galaxy\nHow many planets are in our solar system? | 8 | 9; 7; 10\nAbout how far is Earth's axis tilted? | 23.5° | 45°; 90°; 5°\nThe planets in order from the Sun | Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune | Mercury, Venus, Mars, Earth, Jupiter, Saturn, Neptune, Uranus; Venus, Mercury, Earth, Mars, Saturn, Jupiter, Uranus, Neptune; Mercury, Earth, Venus, Mars, Jupiter, Uranus, Saturn, Neptune"
+   },
+   {
+    "id": "earth",
+    "name": "Earth's systems",
+    "desc": "Rocks, plates, water, weather",
+    "ask": "t",
+    "rev": 0.25,
+    "pt": "{d}",
+    "ptl": "Name the science word",
+    "pd": "What does “{t}” mean?",
+    "items": "crust | Earth's thin, rocky outer layer | #layer\nmantle | The thick layer of hot rock below the crust that flows very slowly | #layer\nouter core | The layer of liquid iron and nickel around the inner core | #layer\ninner core | Earth's solid, extremely hot center of iron and nickel | #layer\nplate tectonics | The theory that Earth's surface is broken into moving plates\ncontinental drift | Alfred Wegener's idea that the continents slowly move\nPangaea | The supercontinent that began breaking apart about 200 million years ago\nconvergent boundary | Where two plates push together, which can build mountains | #bound\ndivergent boundary | Where two plates pull apart, forming ridges and rift valleys | #bound\ntransform boundary | Where two plates slide past each other, causing earthquakes | #bound\nigneous rock | Rock formed when melted rock cools and hardens | #rock\nsedimentary rock | Rock formed when layers of sediment are pressed and cemented together | #rock\nmetamorphic rock | Rock changed by heat and pressure | #rock\nrock cycle | The process by which rocks change from one type to another\nweathering | Breaking rock down into smaller pieces | #wed\nerosion | Moving weathered rock and soil by water, wind, or ice | #wed\ndeposition | Dropping sediment in a new place | #wed\nmagma | Melted rock beneath Earth's surface | #melt\nlava | Melted rock that reaches Earth's surface | #melt\nfossil | Preserved remains or traces of a living thing from long ago\nwater cycle | The nonstop movement of water between Earth's surface and the air\nprecipitation | Water falling from clouds as rain, snow, sleet, or hail\ntranspiration | Water vapor given off by plant leaves\nrunoff | Water that flows over land into streams and rivers\ngroundwater | Water stored underground in soil and rock\nair mass | A huge body of air with about the same temperature and humidity throughout\nfront | The boundary where two air masses meet\ncold front | Where cold air pushes under warm air, often bringing storms | #front\nwarm front | Where warm air slides up over cold air, often bringing steady rain | #front\nhumidity | The amount of water vapor in the air\nweather | The condition of the atmosphere at a certain time and place | #wc\nclimate | The average weather in an area over many years | #wc\nocean current | A stream of ocean water that flows in a steady direction\nCoriolis effect | The curving of winds and currents caused by Earth's rotation\natmosphere | The layer of gases surrounding Earth\nWhat powers the water cycle? | The Sun | The Moon; Earth's core; Wind\nWhat is evidence for continental drift? | Matching fossils and rocks on different continents | The phases of the Moon; Ocean tides; The seasons\nWhich type of rock forms from cooled lava? | Igneous | Sedimentary; Metamorphic; Fossil rock\nWhich type of rock most often contains fossils? | Sedimentary | Igneous; Metamorphic; Volcanic glass\nThe Himalayas formed at which kind of plate boundary? | Convergent | Divergent; Transform; Hot spot\nThe San Andreas Fault in California is a… | Transform boundary | Divergent boundary; Convergent boundary; Hot spot\nA cold front passing through usually brings… | Storms, then cooler weather | Weeks of warm weather; No change at all; Only fog"
+   }
+  ],
+  "ss": [
+   {
+    "id": "river",
+    "name": "River valley civilizations",
+    "desc": "Mesopotamia, Egypt, Indus, China",
+    "qa": true,
+    "items": "Mesopotamia means… | Land between the rivers | Land of the pharaohs; Black land; River of gold\nMesopotamia grew between which two rivers? | Tigris and Euphrates | Nile and Jordan; Indus and Ganges; Huang He and Yangtze\nThe curved strip of rich farmland in Southwest Asia | Fertile Crescent\nSumerian writing made of wedge-shaped marks | Cuneiform\nA stepped temple tower in a Mesopotamian city | Ziggurat\nBabylonian king famous for an early written code of laws | Hammurabi\n“An eye for an eye” comes from this set of laws | Code of Hammurabi\nA city and the land around it with its own government | City-state\nEgyptian civilization grew along which river? | Nile | Tigris; Indus; Amazon\nA king of ancient Egypt, seen as a god | Pharaoh\nEgyptian writing that used pictures and symbols | Hieroglyphics\nPaper-like material Egyptians made from river reeds | Papyrus\nHuge stone tombs built for Egyptian kings | Pyramids\nPreserving a body to prepare it for the afterlife | Mummification\nStone that helped scholars finally read hieroglyphics | Rosetta Stone\nRich soil left behind when a river floods | Silt\nTriangle-shaped land where a river meets the sea | Delta\nThe Indus Valley civilization grew in present-day… | Pakistan and northwest India | Egypt; China; Iraq\nTwo major cities of the Indus Valley | Harappa and Mohenjo-daro | Ur and Babylon; Memphis and Thebes; Athens and Sparta\nIndus Valley cities are famous for… | Grid streets and drainage systems | Giant pyramids; Ziggurats; The Great Wall\nSeasonal winds that bring heavy rain to South Asia | Monsoon\nEarly China grew along this river, nicknamed “China's Sorrow” | Huang He (Yellow River)\nThe first Chinese dynasty with written records | Shang dynasty\nBones Shang rulers used to ask their ancestors questions | Oracle bones\nA series of rulers from the same family | Dynasty\nThe Chinese belief that heaven gives a ruler the right to rule | Mandate of Heaven\nBringing water to crops through canals and ditches | Irrigation\nExtra food beyond what people need to survive | Surplus\nWhen workers focus on one kind of job | Specialization\nWhy did the first civilizations form near rivers? | Water, fertile soil, and transportation | Rivers kept out every enemy; Rivers were full of gold; Deserts were too cold\nThe first civilizations began around… | 3500 BCE | 500 CE; 1500 CE; 100 BCE\nWhat does BCE stand for? | Before Common Era | Before Classical Empires; Before Civilization Existed; Big Common Era"
+   },
+   {
+    "id": "classic",
+    "name": "Greece & Rome",
+    "desc": "Democracy, the republic, empire",
+    "qa": true,
+    "items": "A Greek city-state | Polis\nGovernment where citizens vote on laws themselves, as in Athens | Direct democracy\nGreek city-state built around military strength | Sparta\nGreek city-state known for democracy, art, and learning | Athens\nTemple to Athena on the Acropolis in Athens | Parthenon\nThe high, fortified hill of a Greek city | Acropolis\nGreek philosopher who taught by asking questions | Socrates\nStudent of Socrates who wrote The Republic | Plato\nPhilosopher who tutored Alexander the Great | Aristotle\nMacedonian king who built a huge empire and spread Greek culture | Alexander the Great\nGreek culture blended with Persian, Egyptian, and Indian cultures after Alexander | Hellenistic culture\nGames held at Olympia to honor Zeus | Olympic Games\nRule by a small group of powerful people | Oligarchy\nLand surrounded by water on three sides, like Greece | Peninsula\nIn Athens, who could be citizens? | Free men born in Athens | Everyone who lived there; Women and enslaved people; Only the king's family\nGovernment where citizens elect representatives to make laws | Republic\nRome was founded along which river? | Tiber | Nile; Danube; Thames\nWealthy, powerful landowning families of Rome | Patricians\nOrdinary Roman citizens, such as farmers and merchants | Plebeians\nTwo leaders elected each year to run the Roman Republic | Consuls\nRoman council of powerful men who advised leaders and made laws | Senate\nRome's first written laws, posted in the Forum | Twelve Tables\nRoman leader given total power for a short time in an emergency | Dictator\nRoman general who became dictator for life and was killed in 44 BCE | Julius Caesar\nThe first Roman emperor | Augustus\nAbout 200 years of peace across the Roman Empire | Pax Romana\nStone channels that carried water to Roman cities | Aqueducts\nHuge Roman arena where people watched gladiator contests | Colosseum\nThe language of the Romans | Latin\nStrong building material that helped Romans build domes and roads | Concrete\nThe traditional date for the fall of the Western Roman Empire | 476 CE | 44 BCE; 1066 CE; 1492 CE\nAn idea Kentucky's government borrowed from Rome | Elected representatives in a senate | Rule by a pharaoh; A council of priests; A king chosen by birth\nAn idea Kentucky's government borrowed from Athens | Citizens voting and serving on juries | Rule by one king; Rule by priests; Having no laws"
+   },
+   {
+    "id": "empires",
+    "name": "Empires of Asia",
+    "desc": "Persia, India, and China",
+    "qa": true,
+    "items": "First emperor to unify China, who standardized money and writing | Qin Shi Huangdi\nLong wall built to protect China from northern invaders | Great Wall\nThousands of clay soldiers buried with China's first emperor | Terracotta Army\nChinese dynasty that opened the Silk Road and made Confucianism official | Han dynasty\nTrade routes linking China to Southwest Asia and the Mediterranean | Silk Road\nWriting material invented in China during the Han dynasty | Paper\nTests used to choose government officials in China | Civil service exams\nChinese thinker who taught respect for family, elders, and good government | Confucius\nRespect for one's parents and ancestors | Filial piety\nChinese philosophy of living in harmony with nature, or “the Way” | Daoism\nChinese philosophy built on strict laws and harsh punishments | Legalism\nEmpire that built the Royal Road and let conquered peoples keep their customs | Persian Empire\nPersian king who founded the empire and was known for tolerance | Cyrus the Great\nPersian ruler who divided the empire into provinces | Darius I\nGovernors of Persian provinces | Satraps\nIndian empire whose ruler Asoka spread Buddhism | Maurya Empire\nMauryan emperor who gave up war and spread Buddhism | Asoka\nIndian empire remembered as a golden age of math and science | Gupta Empire\nGupta mathematicians helped develop this number | Zero | One hundred; Pi; Negative one\nSocial class system that developed in ancient India | Caste system\nPayment a weaker state makes to a stronger one | Tribute\nMany lands and peoples ruled by one government | Empire\nAncient language of India used in sacred texts | Sanskrit\nMountains that separate India from the rest of Asia | Himalayas\nLarge desert in northern China and Mongolia | Gobi Desert"
+   },
+   {
+    "id": "gov",
+    "name": "Government & economics",
+    "desc": "Kinds of government, trade, Kentucky",
+    "ask": "t",
+    "rev": 0.3,
+    "pt": "{d}",
+    "ptl": "Name the term",
+    "pd": "What does “{t}” mean?",
+    "items": "monarchy | Government ruled by a king or queen who inherits power | #gov\ndemocracy | Government where citizens hold power and vote | #gov\nrepublic | Government where citizens elect leaders to represent them | #gov\ntheocracy | Government ruled by religious leaders or religious law | #gov\noligarchy | Government ruled by a small group of powerful people | #gov\nempire | Many lands and peoples ruled by one powerful government\ndictatorship | Government where one person has total power | #gov\ncitizen | A member of a state, with rights and responsibilities\ncivic responsibility | Duties citizens owe, like voting, serving on juries, and obeying laws\nlaw | A rule made and enforced by a government\nlegislative branch | The branch of government that makes laws | #branch\nexecutive branch | The branch of government that carries out laws | #branch\njudicial branch | The branch of government that interprets laws in courts | #branch\nbarter | Trading goods or services without using money\ncurrency | Money used to buy and sell\nmedium of exchange | Anything widely accepted in trade, like coins or shells\nmarket | A place or system where buyers and sellers exchange goods\ntrade network | Connected routes used to exchange goods and ideas\nsupply chain | The steps a product goes through from raw materials to the buyer\nscarcity | Not having enough resources to meet everyone's wants\nopportunity cost | The value of the next best choice you give up\nspecialization | Focusing on producing one kind of good or service\nproductivity | How much is produced with a certain amount of work\nsurplus | More of something than is needed\nimport | A good brought in from another place | #trade\nexport | A good sent out to sell in another place | #trade\ntax | Money people pay to support the government\ngoods | Physical items that can be bought and sold | #gs\nservices | Work done for others, like teaching or healing | #gs\nKentucky's capital city | Frankfort | Louisville; Lexington; Bowling Green\nKentucky's lawmaking body | General Assembly | Congress; Roman Senate; Parliament\nThe head of Kentucky's executive branch | Governor | Mayor; President; Chief Justice\nThe two houses of the Kentucky General Assembly | Senate and House of Representatives | Senate and City Council; House and Cabinet; Assembly and Supreme Court"
+   },
+   {
+    "id": "belief",
+    "name": "World religions & beliefs",
+    "desc": "Where major belief systems began",
+    "qa": true,
+    "items": "Religion that began in South Asia, with beliefs in karma, dharma, and reincarnation | Hinduism\nReligion that began with the teachings of Siddhartha Gautama | Buddhism\nA title meaning “Enlightened One” | Buddha\nBuddhist teachings about suffering and how to end it | Four Noble Truths\nThe Buddhist guide to right living | Eightfold Path\nThe idea that a person's actions affect their future lives | Karma\nThe rebirth of the soul in a new body | Reincarnation\nReligion of the ancient Israelites, teaching belief in one God | Judaism\nThe first five books of the Hebrew Bible | Torah\nBelief in one God | Monotheism\nBelief in many gods | Polytheism\nReligion based on the life and teachings of Jesus, which began in the Roman Empire | Christianity\nPhilosophy based on the teachings of Confucius | Confucianism\nChinese belief system linked to the teacher Laozi | Daoism\nMost ancient Mesopotamians, Egyptians, Greeks, and Romans were… | Polytheistic | Monotheistic; Buddhist; Confucian\nBuddhism spread from India into China along the… | Silk Road | Royal Road; Nile River; Appian Way\nRoman emperor who made Christianity legal in 313 CE | Constantine"
+   }
+  ],
+  "ela": [
+   {
+    "id": "roots",
+    "name": "Greek & Latin roots",
+    "desc": "Unlock big words",
+    "ask": "t",
+    "rev": 0.4,
+    "pt": "Which root means “{d}”?",
+    "pd": "What does the root “{t}” mean?",
+    "items": "bio | life | ~biology, biography\ngeo | earth | ~geography, geology | #earth\ngraph | write | ~autograph, paragraph | #write\nscrib, script | write | ~describe, manuscript | #write\ntele | far | ~telephone, telescope\nphon | sound | ~phonics, symphony\nphoto | light | ~photograph, photosynthesis\nmicro | small | ~microscope, microbe\nmeter | measure | ~thermometer, perimeter\ntherm | heat | ~thermos, thermal\nauto | self | ~autograph, automatic\nhydr | water | ~hydrant, dehydrate | #water\naqua | water | ~aquarium, aquatic | #water\nchron | time | ~chronological, synchronize\nlogy | study of | ~biology, zoology\nastro, aster | star | ~astronaut, asterisk\ncent | hundred | ~century, percent\nport | carry | ~transport, portable\ndict | say | ~predict, dictionary\nspect | look | ~inspect, spectator | #see\nvis, vid | see | ~vision, video | #see\naud | hear | ~audio, audience\nrupt | break | ~erupt, interrupt | #break\nfract | break | ~fraction, fracture | #break\nstruct | build | ~construct, structure\ntract | pull | ~tractor, attract\nject | throw | ~eject, project\nmit, miss | send | ~transmit, missile\nduc, duct | lead | ~conduct, educate\ncred | believe | ~credible, incredible\nterr | land | ~territory, terrain | #earth\nped | foot | ~pedal, pedestrian | #foot\npod | foot | ~tripod, podium | #foot\nmanu | hand | ~manual, manufacture\nvert, vers | turn | ~reverse, convert\nmot, mov | move | ~motion, remove\nvor | eat | ~carnivore, herbivore\nform | shape | ~transform, uniform\npath | feeling | ~sympathy, empathy\nphobia | fear | ~arachnophobia, claustrophobia\npoly | many | ~polygon, polytheism\nmono | one | ~monotheism, monologue | #one\nuni | one | ~unicycle, uniform | #one\nbi | two | ~bicycle, bilingual\ntri | three | ~triangle, tripod\ndec | ten | ~decade, decimal\ndemo | people | ~democracy, epidemic\ncracy | rule | ~democracy, theocracy\npolis | city | ~metropolis, police"
+   },
+   {
+    "id": "affix",
+    "name": "Prefixes & suffixes",
+    "desc": "Word parts that change meaning",
+    "ask": "t",
+    "rev": 0.4,
+    "pt": "Which word part means “{d}”?",
+    "pd": "What does “{t}” mean?",
+    "items": "un- | not | ~unhappy, unlock | #not\ndis- | not, opposite of | ~disagree, dishonest | #not\nnon- | not | ~nonfiction, nonstop | #not\nim-, in- | not | ~impossible, incorrect | #not\nre- | again | ~redo, rewrite\npre- | before | ~preview, prehistoric | #before\nfore- | before | ~forecast, foresee | #before\npost- | after | ~postpone, postwar\nmis- | wrongly | ~misspell, misread\nsub- | under | ~submarine, subway\nsuper- | above, beyond | ~superhuman, supervise\ninter- | between | ~interstate, interrupt\ntrans- | across | ~transport, transatlantic\nanti- | against | ~antibiotic, antifreeze\nco-, com- | together, with | ~cooperate, combine\nex- | out of | ~exit, export\nsemi- | half | ~semicircle, semifinal\nmid- | middle | ~midnight, midway\n-ful | full of | ~hopeful, careful | #full\n-ous | full of, having | ~famous, dangerous | #full\n-less | without | ~fearless, careless\n-able, -ible | can be done | ~readable, visible\n-er, -or | one who | ~teacher, actor | #who\n-ist | one who practices | ~artist, scientist | #who\n-ment | action or result | ~movement, payment\n-ness | state of being | ~kindness, darkness | #state\n-tion, -sion | act or state of | ~invention, decision | #state\n-ly | in a certain way | ~quickly, slowly\n-ology | study of | ~biology, geology\n-est | the most | ~fastest, tallest"
+   },
+   {
+    "id": "lit",
+    "name": "Figurative language & literature",
+    "desc": "Devices, plot, point of view",
+    "ask": "t",
+    "rev": 0.25,
+    "pt": "{d}",
+    "ptl": "Name the term",
+    "pd": "What does “{t}” mean?",
+    "items": "simile | A comparison using “like” or “as” | #fig\nmetaphor | A comparison that says one thing is another, without “like” or “as” | #fig\npersonification | Giving human qualities to something that is not human | #fig\nhyperbole | Extreme exaggeration for effect | #fig\nidiom | A phrase that means something different from its actual words | #fig\nalliteration | Repeating the same beginning consonant sound in nearby words | #fig\nonomatopoeia | A word that imitates a sound | #fig\nimagery | Language that appeals to the five senses\ntheme | The central message or lesson of a story | #idea\ncentral idea | The most important point of an informational text | #idea\nplot | The sequence of events in a story\nexposition | The beginning of a plot, which introduces the characters and setting | #plot\nrising action | Events that build tension toward the climax | #plot\nclimax | The turning point, or moment of greatest tension | #plot\nfalling action | Events after the climax that lead toward the ending | #plot\nresolution | How the conflict is settled at the end | #plot\nconflict | The struggle or problem in a story\nprotagonist | The main character | #char\nantagonist | The character or force working against the main character | #char\nsetting | Where and when a story takes place\nfirst-person point of view | The narrator is a character who uses “I” and “we” | #pov\nthird-person limited | A narrator outside the story who knows one character's thoughts | #pov\nthird-person omniscient | A narrator outside the story who knows every character's thoughts | #pov\nforeshadowing | Hints about what will happen later | #time\nflashback | A scene that jumps back to show an earlier event | #time\nmood | The feeling a text creates for the reader | #mt\ntone | The author's attitude toward the subject | #mt\ninference | A conclusion based on evidence plus what you already know\nsuspense | Tension the reader feels about what will happen next\ndialogue | Conversation between characters\nstanza | A group of lines in a poem\nirony | When the opposite of what is expected happens\nsymbol | An object that stands for a bigger idea\nName the device: “Her smile was as bright as the sun.” | Simile | Metaphor; Hyperbole; Personification\nName the device: “The classroom was a zoo.” | Metaphor | Simile; Onomatopoeia; Alliteration\nName the device: “The wind whispered through the trees.” | Personification | Simile; Hyperbole; Alliteration\nName the device: “I've told you a million times!” | Hyperbole | Simile; Personification; Onomatopoeia\nName the device: “Sally sells seashells by the seashore.” | Alliteration | Onomatopoeia; Metaphor; Hyperbole\nName the device: “The bacon sizzled and popped.” | Onomatopoeia | Alliteration; Simile; Metaphor\nName the device: “It's raining cats and dogs.” | Idiom | Personification; Simile; Onomatopoeia\nPerson vs. nature, person vs. self, and person vs. society are types of… | Conflict | Theme; Setting; Mood\nA story told by a narrator who says “I” uses… | First-person point of view | Third-person limited; Third-person omniscient; Second-person point of view"
+   },
+   {
+    "id": "gram",
+    "name": "Grammar & parts of speech",
+    "desc": "Sentence parts and types",
+    "ask": "t",
+    "rev": 0.25,
+    "pt": "{d}",
+    "ptl": "Name the term",
+    "pd": "What does “{t}” mean?",
+    "items": "noun | A person, place, thing, or idea | #pos\npronoun | A word that takes the place of a noun, like he, she, it, or they | #pos\nverb | A word that shows action or a state of being | #pos\nadjective | A word that describes a noun or pronoun | #pos\nadverb | A word that describes a verb, an adjective, or another adverb | #pos\npreposition | A word that shows how a noun relates to other words, like in, on, under, or after | #pos\nconjunction | A word that joins words or groups of words, like and, but, or or | #pos\ninterjection | A word that shows strong feeling, like Wow! or Oops! | #pos\nsubject | The part of a sentence that tells who or what the sentence is about\npredicate | The part of a sentence that tells what the subject does or is\nindependent clause | A group of words with a subject and verb that can stand alone | #clause\ndependent clause | A group of words with a subject and verb that cannot stand alone | #clause\nsimple sentence | A sentence with one independent clause | #stype\ncompound sentence | Two independent clauses joined by a comma and conjunction, or by a semicolon | #stype\ncomplex sentence | An independent clause plus at least one dependent clause | #stype\nrun-on sentence | Two or more sentences joined without the right punctuation\nsentence fragment | An incomplete sentence missing a subject, a verb, or a complete thought\ndeclarative sentence | A sentence that makes a statement | #purpose\ninterrogative sentence | A sentence that asks a question | #purpose\nimperative sentence | A sentence that gives a command | #purpose\nexclamatory sentence | A sentence that shows strong feeling | #purpose\nsynonym | A word that means the same or nearly the same as another word\nantonym | A word that means the opposite of another word\nhomophone | Words that sound alike but have different meanings and spellings, like their and there\nintensive pronoun | A -self or -selves pronoun used for emphasis, as in “I myself”\ncontext clues | Hints in nearby words that help you figure out a word's meaning\nIn “The dog ran quickly,” which word is the adverb? | quickly | dog; ran; The\nIn “She gave him the book,” which word is the verb? | gave | She; him; book\nWhich one is a compound sentence? | I studied, and I passed the test. | I studied for the test.; Because I studied hard.; After the test ended, I went home.\nWhich word is a conjunction? | but | under; quickly; wow\nWhich word is a preposition? | beneath | happy; and; run\nFill in the blank: “They're going to ___ house.” | their | there; they're; thier"
+   }
+  ],
+  "geo": [
+   {
+    "id": "world",
+    "name": "Continents, oceans & maps",
+    "desc": "Map skills and big landforms",
+    "qa": true,
+    "items": "The largest continent | Asia | Africa; North America; Antarctica\nThe smallest continent | Australia | Europe; Antarctica; South America\nThe largest ocean | Pacific Ocean | Atlantic Ocean; Indian Ocean; Arctic Ocean\nThe smallest ocean | Arctic Ocean | Indian Ocean; Southern Ocean; Atlantic Ocean\nHow many continents are there? | 7 | 5; 6; 8\nHow many oceans are there? | 5 | 3; 4; 7\nThe ocean between North America and Europe | Atlantic Ocean | Pacific Ocean; Indian Ocean; Arctic Ocean\nThe ocean between Africa and Australia | Indian Ocean | Atlantic Ocean; Pacific Ocean; Arctic Ocean\nThe continent where Egypt is | Africa | Asia; Europe; South America\nThe continent where China and India are | Asia | Africa; Europe; Australia\nThe continent where Greece and Italy are | Europe | Asia; Africa; North America\nThe continent covered almost entirely by ice | Antarctica | Australia; Europe; Asia\nThe continent where Kentucky is | North America | South America; Europe; Asia\nThe continent where Brazil and the Amazon River are | South America | Africa; North America; Australia\nThe imaginary line at 0° latitude | Equator | Prime Meridian; Tropic of Cancer; Arctic Circle\nThe imaginary line at 0° longitude, through Greenwich, England | Prime Meridian | Equator; International Date Line; Tropic of Capricorn\nEast–west lines that measure distance north or south of the equator | Latitude lines | Longitude lines; Contour lines; Time zones\nNorth–south lines that measure distance east or west of the prime meridian | Longitude lines | Latitude lines; Contour lines; Borders\nHalf of the Earth | Hemisphere | Continent; Region; Quadrant\nThe map symbol that shows north, east, south, and west | Compass rose | Map key; Scale; Grid\nThe part of a map that explains its symbols | Map key (legend) | Compass rose; Scale; Title\nThe part of a map that compares map distance to real distance | Scale | Compass rose; Map key; Grid\nLand surrounded by water on three sides | Peninsula | Island; Isthmus; Delta\nLand surrounded by water on all sides | Island | Peninsula; Isthmus; Plateau\nA narrow strip of land connecting two larger landmasses | Isthmus | Peninsula; Island; Strait\nThe longest river in the world (by most measurements) | Nile River | Amazon River; Mississippi River; Yangtze River\nThe sea between Europe and Africa where Greece and Rome grew | Mediterranean Sea | Red Sea; Caribbean Sea; Black Sea\nThe largest hot desert in the world | Sahara | Gobi; Mojave; Kalahari\nThe highest mountain on Earth | Mount Everest | Mount Kilimanjaro; Mount Fuji; Denali\nKentucky is in which hemispheres? | Northern and Western | Northern and Eastern; Southern and Western; Southern and Eastern"
+   },
+   {
+    "id": "states",
+    "name": "US states & capitals",
+    "desc": "All 50",
+    "ask": "d",
+    "rev": 0.35,
+    "pt": "{d} is the capital of which state?",
+    "pd": "What is the capital of {t}?",
+    "items": "Alabama | Montgomery\nAlaska | Juneau\nArizona | Phoenix\nArkansas | Little Rock\nCalifornia | Sacramento\nColorado | Denver\nConnecticut | Hartford\nDelaware | Dover\nFlorida | Tallahassee\nGeorgia | Atlanta\nHawaii | Honolulu\nIdaho | Boise\nIllinois | Springfield\nIndiana | Indianapolis\nIowa | Des Moines\nKansas | Topeka\nKentucky | Frankfort\nLouisiana | Baton Rouge\nMaine | Augusta\nMaryland | Annapolis\nMassachusetts | Boston\nMichigan | Lansing\nMinnesota | Saint Paul\nMississippi | Jackson\nMissouri | Jefferson City\nMontana | Helena\nNebraska | Lincoln\nNevada | Carson City\nNew Hampshire | Concord\nNew Jersey | Trenton\nNew Mexico | Santa Fe\nNew York | Albany\nNorth Carolina | Raleigh\nNorth Dakota | Bismarck\nOhio | Columbus\nOklahoma | Oklahoma City\nOregon | Salem\nPennsylvania | Harrisburg\nRhode Island | Providence\nSouth Carolina | Columbia\nSouth Dakota | Pierre\nTennessee | Nashville\nTexas | Austin\nUtah | Salt Lake City\nVermont | Montpelier\nVirginia | Richmond\nWashington | Olympia\nWest Virginia | Charleston\nWisconsin | Madison\nWyoming | Cheyenne"
+   }
+  ]
+ },
+ "qr": {
+  "items": {
+   "sci": [
+    {
+     "text": "This organelle is surrounded by a double membrane and holds the cell's DNA in chromosomes. Often called the control center of the cell, it directs the cell's activities. Name this organelle.",
+     "ans": "nucleus"
+    },
+    {
+     "text": "These green organelles contain the pigment chlorophyll and are found in plant cells but not animal cells. Inside them, light energy is used to make sugar. Name these organelles where photosynthesis happens.",
+     "ans": "chloroplasts",
+     "accept": [
+      "chloroplast"
+     ]
+    },
+    {
+     "text": "Robert Hooke first used this word in 1665 after looking at thin slices of cork through a microscope. Name this basic unit of structure and function in all living things.",
+     "ans": "cell",
+     "accept": [
+      "cells"
+     ]
+    },
+    {
+     "text": "Bacteria and amoebas are made of only one cell, while humans are made of trillions. What term describes organisms that are made of just one cell?",
+     "ans": "unicellular",
+     "accept": [
+      "single celled",
+      "one celled",
+      "unicellular organisms"
+     ]
+    },
+    {
+     "text": "In this kind of cell division, one cell divides into two identical daughter cells with the same number of chromosomes as the parent. It is used for growth and repair. Name this process.",
+     "ans": "mitosis"
+    },
+    {
+     "text": "In a monastery garden, Gregor Mendel tracked traits like flower color and seed shape through generations of these plants, discovering the basic laws of heredity. Name these plants.",
+     "ans": "pea plants",
+     "accept": [
+      "peas",
+      "pea",
+      "garden peas",
+      "pea plant"
+     ]
+    },
+    {
+     "text": "A trait that shows up whenever at least one copy of its allele is present is described by this word. It is the opposite of recessive. Name this kind of trait.",
+     "ans": "dominant",
+     "accept": [
+      "dominant trait"
+     ]
+    },
+    {
+     "text": "Named for a British geneticist, this chart uses a grid of four boxes to predict the possible genetic makeup of offspring. Name this diagram.",
+     "ans": "Punnett square",
+     "accept": [
+      "punnett"
+     ]
+    },
+    {
+     "text": "A caterpillar becomes a pupa inside a chrysalis before emerging as a butterfly, and tadpoles change into frogs. Name this process of dramatic change in body form.",
+     "ans": "metamorphosis",
+     "accept": [
+      "complete metamorphosis"
+     ]
+    },
+    {
+     "text": "Charles Darwin studied finches with differently shaped beaks on these Pacific islands that belong to Ecuador. Name these islands that helped inspire his ideas about evolution.",
+     "ans": "Galápagos Islands",
+     "accept": [
+      "galapagos",
+      "galapagos islands"
+     ]
+    },
+    {
+     "text": "Darwin explained that organisms with traits better suited to their environment survive and reproduce more often, passing those traits on. Name this process, sometimes summed up as survival of the fittest.",
+     "ans": "natural selection",
+     "accept": [
+      "evolution by natural selection"
+     ]
+    },
+    {
+     "text": "The stamen of a flower makes pollen. This female part of a flower includes the stigma, the style, and the ovary, where seeds develop. Name this part.",
+     "ans": "pistil",
+     "accept": [
+      "carpel"
+     ]
+    },
+    {
+     "text": "Plants give off water vapor through tiny openings called stomata, usually on the undersides of their leaves. Name this process, which adds water to the atmosphere as part of the water cycle.",
+     "ans": "transpiration"
+    },
+    {
+     "text": "Ferns and mosses do not make seeds. Instead they reproduce with these tiny single cells that can grow into new plants. Name these reproductive cells.",
+     "ans": "spores",
+     "accept": [
+      "spore"
+     ]
+    },
+    {
+     "text": "In 1869 this Russian chemist arranged the known elements into a table and left gaps for elements that had not been discovered yet. Name this scientist.",
+     "ans": "Dmitri Mendeleev",
+     "accept": [
+      "mendeleev"
+     ]
+    },
+    {
+     "text": "This element has atomic number one and is the lightest and most abundant element in the universe. Name this element with the symbol H.",
+     "ans": "hydrogen"
+    },
+    {
+     "text": "The chemical symbol for this element comes from its Latin name, aurum. Name this precious yellow metal with the symbol A u.",
+     "ans": "gold"
+    },
+    {
+     "text": "The chemical symbol for this element comes from its Latin name, natrium. It combines with chlorine to make table salt. Name this element with the symbol N a.",
+     "ans": "sodium"
+    },
+    {
+     "text": "Rusting iron, burning wood, and baking a cake are all examples of this kind of change, in which a new substance with new properties forms. Name this type of change.",
+     "ans": "chemical change",
+     "accept": [
+      "chemical reaction",
+      "chemical"
+     ]
+    },
+    {
+     "text": "A salad or a bowl of trail mix, where you can see the separate parts, is a mixture described by this word beginning with the prefix hetero. Name this kind of mixture.",
+     "ans": "heterogeneous mixture",
+     "accept": [
+      "heterogeneous"
+     ]
+    },
+    {
+     "text": "This property is found by dividing an object's mass by its volume. An object with more of it than water will sink in water. Name this property.",
+     "ans": "density"
+    },
+    {
+     "text": "On the pH scale, seven is neutral. Lemon juice and vinegar have pH values below seven and taste sour. Name this type of substance.",
+     "ans": "acid",
+     "accept": [
+      "acids",
+      "acidic"
+     ]
+    },
+    {
+     "text": "This law says an object at rest stays at rest and an object in motion stays in motion unless an unbalanced force acts on it. It is also called the law of inertia. Which of Newton's laws is this?",
+     "ans": "first law",
+     "accept": [
+      "newtons first law",
+      "first",
+      "1st",
+      "newtons 1st law",
+      "1st law"
+     ]
+    },
+    {
+     "text": "Measured in newtons, this force pulls every object that has mass toward every other object. On Earth it gives objects their weight. Name this force.",
+     "ans": "gravity",
+     "accept": [
+      "gravitational force"
+     ]
+    },
+    {
+     "text": "The highest point of a wave is called the crest. Name the lowest point of a wave.",
+     "ans": "trough"
+    },
+    {
+     "text": "Measured in hertz, this property of a wave tells how many waves pass a point each second. Name this property.",
+     "ans": "frequency"
+    },
+    {
+     "text": "Sound cannot travel through this, which is why there is no sound in outer space. Name this term for a space with no matter in it at all.",
+     "ans": "vacuum"
+    },
+    {
+     "text": "A book on a high shelf and a stretched rubber band both have this kind of stored energy. Name this type of energy, the partner of kinetic energy.",
+     "ans": "potential energy",
+     "accept": [
+      "potential",
+      "gravitational potential energy",
+      "elastic potential energy"
+     ]
+    },
+    {
+     "text": "Radio waves have the longest wavelengths in this spectrum and gamma rays have the shortest. Visible light is only a small part of it. Name this spectrum.",
+     "ans": "electromagnetic spectrum",
+     "accept": [
+      "em spectrum",
+      "electromagnetic"
+     ]
+    },
+    {
+     "text": "White light passing through a prism splits into colors remembered by the name Roy G. Biv. Which of those colors has the longest wavelength?",
+     "ans": "red"
+    },
+    {
+     "text": "The lithosphere includes Earth's crust and upper mantle. Name the part of Earth's system that includes all of its water, such as oceans, lakes, rivers, and glaciers.",
+     "ans": "hydrosphere"
+    },
+    {
+     "text": "Weather happens in the troposphere. The stratosphere above it contains this layer of a gas made of three oxygen atoms, which absorbs harmful ultraviolet rays. Name this layer.",
+     "ans": "ozone layer",
+     "accept": [
+      "ozone"
+     ]
+    },
+    {
+     "text": "Coal, oil, and natural gas formed over millions of years from the remains of ancient plants and animals, and they cannot be replaced quickly. Name this group of nonrenewable energy sources.",
+     "ans": "fossil fuels",
+     "accept": [
+      "fossil fuel"
+     ]
+    },
+    {
+     "text": "During this astronomical event, the Moon passes between Earth and the Sun and the Moon's shadow falls on part of Earth. Name this event.",
+     "ans": "solar eclipse"
+    },
+    {
+     "text": "Polaris sits at the end of the handle of the Little Dipper. The Big Dipper is part of this constellation, whose name means Great Bear. Name this constellation.",
+     "ans": "Ursa Major",
+     "accept": [
+      "great bear"
+     ]
+    },
+    {
+     "text": "On July 20, 1969, this American astronaut became the first person to walk on the Moon, describing it as one small step. Name him.",
+     "ans": "Neil Armstrong",
+     "accept": [
+      "armstrong"
+     ]
+    },
+    {
+     "text": "Launched in 1990, this telescope orbits Earth and has taken famous pictures of distant galaxies. Its successor, the James Webb Space Telescope, launched in 2021. Name this telescope named for an American astronomer.",
+     "ans": "Hubble Space Telescope",
+     "accept": [
+      "hubble",
+      "hubble telescope"
+     ]
+    },
+    {
+     "text": "In 2006 Pluto was reclassified into this category of objects, along with Ceres and Eris. Name this category of small round bodies that have not cleared their orbits.",
+     "ans": "dwarf planet",
+     "accept": [
+      "dwarf planets"
+     ]
+    },
+    {
+     "text": "In an experiment, this is the one factor a scientist changes on purpose to see what happens. Name this kind of variable, the opposite of the dependent variable.",
+     "ans": "independent variable",
+     "accept": [
+      "independent",
+      "manipulated variable"
+     ]
+    },
+    {
+     "text": "Liquid volume in milliliters is read at the bottom of the curved surface called the meniscus in this tall, narrow piece of lab glassware. Name this tool.",
+     "ans": "graduated cylinder"
+    },
+    {
+     "text": "In 1928 Alexander Fleming noticed that a mold had killed the bacteria growing in a dish. This led to the first widely used antibiotic. Name this medicine.",
+     "ans": "penicillin"
+    },
+    {
+     "text": "This inventor's laboratory in Menlo Park, New Jersey, produced the phonograph and a practical electric light bulb. Name this inventor nicknamed the Wizard of Menlo Park.",
+     "ans": "Thomas Edison",
+     "accept": [
+      "edison"
+     ]
+    },
+    {
+     "text": "Along with carbohydrates and fats, these nutrients provide calories. Found in meat, beans, and eggs, they build and repair muscles. Name these nutrients.",
+     "ans": "proteins",
+     "accept": [
+      "protein"
+     ]
+    },
+    {
+     "text": "Vitamin C helps prevent scurvy. This vitamin, which your skin can make in sunlight, helps your body absorb calcium for strong bones. Name this vitamin.",
+     "ans": "vitamin D",
+     "accept": [
+      "d"
+     ]
+    },
+    {
+     "text": "The heart, the blood vessels, and the blood make up this body system that carries oxygen and nutrients to every cell. Name this system.",
+     "ans": "circulatory system",
+     "accept": [
+      "circulatory",
+      "cardiovascular system",
+      "cardiovascular"
+     ]
+    },
+    {
+     "text": "When sugar dissolves in water, the water is called the solvent. What is the term for the sugar, the substance that gets dissolved?",
+     "ans": "solute"
+    },
+    {
+     "text": "Bats send out high-pitched sounds and listen for the echoes to find insects in the dark, and dolphins do the same underwater. Name this method of locating objects.",
+     "ans": "echolocation"
+    },
+    {
+     "text": "Animals with a backbone are called vertebrates. What term describes animals without a backbone, such as insects, worms, and jellyfish?",
+     "ans": "invertebrates",
+     "accept": [
+      "invertebrate"
+     ]
+    }
+   ],
+   "ss": [
+    {
+     "text": "This river begins at Lake Itasca in Minnesota and flows south to the Gulf of Mexico past Saint Louis, Memphis, and New Orleans. It also forms Kentucky's western border. Name this river.",
+     "ans": "Mississippi River",
+     "accept": [
+      "mississippi"
+     ]
+    },
+    {
+     "text": "Kentucky borders seven states. This river forms Kentucky's entire northern border, separating it from Illinois, Indiana, and Ohio. Name this river.",
+     "ans": "Ohio River",
+     "accept": [
+      "ohio"
+     ]
+    },
+    {
+     "text": "This old, worn-down mountain range in the eastern United States stretches from Alabama to Maine and includes the Cumberland and Blue Ridge Mountains. Name this range.",
+     "ans": "Appalachian Mountains",
+     "accept": [
+      "appalachians",
+      "appalachian"
+     ]
+    },
+    {
+     "text": "Lake Superior is the largest of these five freshwater lakes along the border between the United States and Canada. Name this group of lakes, often remembered with the word HOMES.",
+     "ans": "Great Lakes"
+    },
+    {
+     "text": "Denali, the tallest mountain in North America, is in this largest U.S. state, which the United States bought from Russia in 1867. Name this state.",
+     "ans": "Alaska"
+    },
+    {
+     "text": "Mammoth Cave National Park, home to the longest known cave system in the world, is in this state whose capital is Frankfort. Name this state.",
+     "ans": "Kentucky"
+    },
+    {
+     "text": "This state is a chain of islands formed by volcanoes such as Mauna Loa and Kilauea. It became the fiftieth state in 1959. Name this state.",
+     "ans": "Hawaii"
+    },
+    {
+     "text": "The Amazon River flows across the northern part of this largest country in South America, where most people speak Portuguese. Name this country.",
+     "ans": "Brazil"
+    },
+    {
+     "text": "Mount Kilimanjaro, the tallest mountain in Africa, rises in this East African country. Name this country.",
+     "ans": "Tanzania"
+    },
+    {
+     "text": "These imaginary lines run from the North Pole to the South Pole and measure distance east or west of the prime meridian. Name these lines.",
+     "ans": "longitude",
+     "accept": [
+      "meridians",
+      "lines of longitude",
+      "longitude lines"
+     ]
+    },
+    {
+     "text": "Hammurabi ruled this Mesopotamian city and created one of the earliest written law codes. Name this city, famous in legend for its Hanging Gardens.",
+     "ans": "Babylon"
+    },
+    {
+     "text": "South of Egypt along the Nile, this African kingdom once conquered Egypt and ruled it as pharaohs. Its later capital, Meroë, was a center of iron working. Name this kingdom.",
+     "ans": "Kush",
+     "accept": [
+      "kingdom of kush",
+      "nubia"
+     ]
+    },
+    {
+     "text": "Mansa Musa, one of the richest people in history, ruled this West African empire and made a famous pilgrimage to Mecca in 1324. Name this empire, whose city Timbuktu became a center of learning.",
+     "ans": "Mali",
+     "accept": [
+      "mali empire"
+     ]
+    },
+    {
+     "text": "The pharaoh Khufu built the largest of these structures at Giza around 2560 BCE. Name these massive stone tombs.",
+     "ans": "pyramids",
+     "accept": [
+      "pyramid",
+      "great pyramid",
+      "great pyramid of giza"
+     ]
+    },
+    {
+     "text": "This young pharaoh died at about age nineteen, and his nearly untouched tomb was discovered by Howard Carter in 1922. Name this boy king.",
+     "ans": "Tutankhamun",
+     "accept": [
+      "king tut",
+      "tut",
+      "tutankhamen"
+     ]
+    },
+    {
+     "text": "The Indus Valley civilization built planned cities with brick houses and covered drains. Name either of its two largest cities.",
+     "ans": "Harappa or Mohenjo-daro",
+     "accept": [
+      "harappa",
+      "mohenjo daro",
+      "mohenjodaro"
+     ]
+    },
+    {
+     "text": "This ruler unified China in 221 BCE, standardized coins and weights, and was buried with thousands of life-size clay soldiers. Name this first emperor.",
+     "ans": "Qin Shi Huangdi",
+     "accept": [
+      "shi huangdi",
+      "qin shi huang",
+      "shihuangdi"
+     ]
+    },
+    {
+     "text": "This statesman led Athens during its golden age in the 400s BCE, when the Parthenon was built. Name him.",
+     "ans": "Pericles"
+    },
+    {
+     "text": "Greek city-states joined together to defeat this empire at the battles of Marathon and Salamis. Name this empire ruled by kings such as Darius and Xerxes.",
+     "ans": "Persian Empire",
+     "accept": [
+      "persia",
+      "persians"
+     ]
+    },
+    {
+     "text": "During the Second Punic War, this general from Carthage famously crossed the Alps with war elephants to attack Rome. Name him.",
+     "ans": "Hannibal"
+    },
+    {
+     "text": "In 44 BCE this Roman leader was stabbed to death on the Ides of March by senators including Brutus and Cassius. Name him.",
+     "ans": "Julius Caesar",
+     "accept": [
+      "caesar"
+     ]
+    },
+    {
+     "text": "Sailing for Spain in 1492 with the Niña, the Pinta, and the Santa María, this Italian explorer reached islands in the Caribbean. Name him.",
+     "ans": "Christopher Columbus",
+     "accept": [
+      "columbus"
+     ]
+    },
+    {
+     "text": "This explorer led the first expedition to sail all the way around the world, though he was killed in the Philippines in 1521 before the voyage was finished. Name him.",
+     "ans": "Ferdinand Magellan",
+     "accept": [
+      "magellan"
+     ]
+    },
+    {
+     "text": "In 1498 this Portuguese explorer became the first European to reach India by sailing around Africa's Cape of Good Hope. Name him.",
+     "ans": "Vasco da Gama",
+     "accept": [
+      "da gama",
+      "gama"
+     ]
+    },
+    {
+     "text": "This Spanish conquistador defeated the Aztec Empire and captured its capital, Tenochtitlan, in 1521. Name him.",
+     "ans": "Hernán Cortés",
+     "accept": [
+      "cortes",
+      "hernan cortes"
+     ]
+    },
+    {
+     "text": "Prince Henry of this country, nicknamed the Navigator, paid for voyages down the coast of Africa in the 1400s. Name this country.",
+     "ans": "Portugal"
+    },
+    {
+     "text": "Many scientists think the first people to reach the Americas crossed this land bridge from Asia during the last Ice Age. Name this land bridge.",
+     "ans": "Bering land bridge",
+     "accept": [
+      "beringia",
+      "bering",
+      "bering strait"
+     ]
+    },
+    {
+     "text": "The Iroquois Confederacy, also called the Haudenosaunee, was an alliance of Native American nations in what is now New York. How many nations originally formed it?",
+     "ans": "five",
+     "accept": [
+      "5"
+     ]
+    },
+    {
+     "text": "Ancestral Puebloans and other peoples of the Southwest built multistory homes from this sun-dried clay brick. Name this building material.",
+     "ans": "adobe"
+    },
+    {
+     "text": "Founded in 1607, this was the first permanent English settlement in North America. Name this Virginia settlement where John Smith and Pocahontas lived.",
+     "ans": "Jamestown"
+    },
+    {
+     "text": "Before landing at Plymouth in 1620, the Pilgrims signed this agreement, an early example of self-government. Name this document named for their ship.",
+     "ans": "Mayflower Compact"
+    },
+    {
+     "text": "In 1775 this frontiersman blazed the Wilderness Road through the Cumberland Gap and founded Boonesborough in Kentucky. Name him.",
+     "ans": "Daniel Boone",
+     "accept": [
+      "boone"
+     ]
+    },
+    {
+     "text": "This Quaker founded the colony of Pennsylvania in 1681 as a place of religious freedom. Name him.",
+     "ans": "William Penn",
+     "accept": [
+      "penn"
+     ]
+    },
+    {
+     "text": "The Boston Tea Party in 1773 protested taxes passed by the Parliament of this country. Name this country.",
+     "ans": "Great Britain",
+     "accept": [
+      "britain",
+      "england",
+      "united kingdom"
+     ]
+    },
+    {
+     "text": "In a 1775 speech in Virginia, this patriot declared, “Give me liberty, or give me death!” Name him.",
+     "ans": "Patrick Henry",
+     "accept": [
+      "henry"
+     ]
+    },
+    {
+     "text": "The first shots of the American Revolution were fired in April 1775 at two Massachusetts towns. Name either town.",
+     "ans": "Lexington and Concord",
+     "accept": [
+      "lexington",
+      "concord"
+     ]
+    },
+    {
+     "text": "Written mostly by Thomas Jefferson, this document was adopted on July 4, 1776. Name this document.",
+     "ans": "Declaration of Independence"
+    },
+    {
+     "text": "The American victory at this 1777 battle in New York convinced France to join the war as an ally. Name this battle, often called the turning point of the Revolution.",
+     "ans": "Saratoga",
+     "accept": [
+      "battle of saratoga"
+     ]
+    },
+    {
+     "text": "The Revolutionary War effectively ended when British General Cornwallis surrendered to George Washington at this Virginia town in 1781. Name it.",
+     "ans": "Yorktown"
+    },
+    {
+     "text": "Before the Constitution, the United States was governed by this weak first plan of government. Name this document.",
+     "ans": "Articles of Confederation"
+    },
+    {
+     "text": "James Madison is called the father of this document, written in Philadelphia in 1787. Its preamble begins with the words “We the People.” Name this document.",
+     "ans": "Constitution",
+     "accept": [
+      "united states constitution",
+      "us constitution",
+      "u s constitution"
+     ]
+    },
+    {
+     "text": "The first ten amendments to the Constitution protect freedoms such as speech and religion. Name this group of amendments.",
+     "ans": "Bill of Rights"
+    },
+    {
+     "text": "In 1803 President Thomas Jefferson doubled the size of the United States by buying this territory from France. Name this purchase.",
+     "ans": "Louisiana Purchase",
+     "accept": [
+      "louisiana"
+     ]
+    },
+    {
+     "text": "Meriwether Lewis and William Clark explored the West with help from this Shoshone woman, who served as an interpreter. Name her.",
+     "ans": "Sacagawea",
+     "accept": [
+      "sacajawea"
+     ]
+    },
+    {
+     "text": "Born in a log cabin in what is now LaRue County, Kentucky, in 1809, this sixteenth president led the nation through the Civil War. Name him.",
+     "ans": "Abraham Lincoln",
+     "accept": [
+      "lincoln"
+     ]
+    },
+    {
+     "text": "This Kentucky senator, nicknamed the Great Compromiser, helped pass the Missouri Compromise. Name him.",
+     "ans": "Henry Clay",
+     "accept": [
+      "clay"
+     ]
+    },
+    {
+     "text": "In this economic system, private individuals own businesses and prices are set by supply and demand in a free market. Name this system used in the United States.",
+     "ans": "capitalism",
+     "accept": [
+      "free enterprise",
+      "market economy",
+      "free market"
+     ]
+    },
+    {
+     "text": "When a bank pays you for keeping your savings there, the payment is called this. The same word can mean a feeling of curiosity. Name this word.",
+     "ans": "interest"
+    },
+    {
+     "text": "During the War of 1812, Francis Scott Key watched the British bombard Fort McHenry and wrote a poem that became the national anthem. Name the anthem.",
+     "ans": "The Star-Spangled Banner",
+     "accept": [
+      "star spangled banner"
+     ]
+    }
+   ],
+   "la": [
+    {
+     "text": "In this 1994 Newbery Medal winner by Lois Lowry, Jonas lives in a community without color or pain until he is chosen to receive memories from an old man. Name this novel.",
+     "ans": "The Giver"
+    },
+    {
+     "text": "After a plane crash, thirteen-year-old Brian Robeson survives alone in the Canadian wilderness with only the tool that gives this Gary Paulsen novel its title. Name this novel.",
+     "ans": "Hatchet"
+    },
+    {
+     "text": "Jess Aarons and Leslie Burke create an imaginary kingdom in the woods in this 1978 Newbery Medal winner by Katherine Paterson. Name this novel.",
+     "ans": "Bridge to Terabithia"
+    },
+    {
+     "text": "In this 1963 Newbery Medal winner by Madeleine L'Engle, Meg Murry travels through space by tessering to rescue her father. Name this novel.",
+     "ans": "A Wrinkle in Time",
+     "accept": [
+      "wrinkle in time"
+     ]
+    },
+    {
+     "text": "A silverback gorilla who lives in a shopping mall narrates this 2013 Newbery Medal winner by Katherine Applegate. Name this novel.",
+     "ans": "The One and Only Ivan",
+     "accept": [
+      "one and only ivan"
+     ]
+    },
+    {
+     "text": "Stanley Yelnats is sent to Camp Green Lake, where boys must dig a hole every day, in this 1999 Newbery Medal winner by Louis Sachar. Name this novel.",
+     "ans": "Holes"
+    },
+    {
+     "text": "In this 1952 classic by E. B. White, a spider spins words into her web to save a pig named Wilbur. Name this novel.",
+     "ans": "Charlotte's Web"
+    },
+    {
+     "text": "Four siblings walk through a wardrobe into the land of Narnia and meet the lion Aslan in this novel by C. S. Lewis. Name this novel.",
+     "ans": "The Lion, the Witch and the Wardrobe",
+     "accept": [
+      "lion the witch and the wardrobe"
+     ]
+    },
+    {
+     "text": "Milo drives a toy car through a tollbooth into the Kingdom of Wisdom, visiting Dictionopolis and Digitopolis, in this 1961 novel by Norton Juster. Name this novel.",
+     "ans": "The Phantom Tollbooth",
+     "accept": [
+      "phantom tollbooth"
+     ]
+    },
+    {
+     "text": "In this novel by Wilson Rawls, Billy Colman saves for two years to buy two coonhound puppies, Old Dan and Little Ann, in the Ozark Mountains. Name this novel.",
+     "ans": "Where the Red Fern Grows"
+    },
+    {
+     "text": "Lewis Carroll wrote this 1865 novel in which a girl follows a White Rabbit down a hole and meets the Mad Hatter and the Queen of Hearts. Name this novel.",
+     "ans": "Alice's Adventures in Wonderland",
+     "accept": [
+      "alice in wonderland",
+      "alices adventures in wonderland"
+     ]
+    },
+    {
+     "text": "Jim Hawkins hunts for buried treasure alongside the one-legged pirate Long John Silver in this novel by Robert Louis Stevenson. Name this novel.",
+     "ans": "Treasure Island"
+    },
+    {
+     "text": "Mary Lennox finds a locked, neglected garden at Misselthwaite Manor in this novel by Frances Hodgson Burnett. Name this novel.",
+     "ans": "The Secret Garden",
+     "accept": [
+      "secret garden"
+     ]
+    },
+    {
+     "text": "In L. Frank Baum's The Wonderful Wizard of Oz, a cyclone carries Dorothy to Oz along with her small dog. Name the dog.",
+     "ans": "Toto"
+    },
+    {
+     "text": "This New England poet wrote “Stopping by Woods on a Snowy Evening” and “The Road Not Taken,” and won four Pulitzer Prizes. Name him.",
+     "ans": "Robert Frost",
+     "accept": [
+      "frost"
+     ]
+    },
+    {
+     "text": "This poet of the Harlem Renaissance wrote the poems “Dreams” and “Mother to Son.” Name him.",
+     "ans": "Langston Hughes",
+     "accept": [
+      "hughes"
+     ]
+    },
+    {
+     "text": "In this poem by Edgar Allan Poe, a mysterious bird visits a grieving man at midnight and keeps repeating the word “Nevermore.” Name this poem.",
+     "ans": "The Raven"
+    },
+    {
+     "text": "This poet and cartoonist wrote the collections Where the Sidewalk Ends and A Light in the Attic, and the picture book The Giving Tree. Name him.",
+     "ans": "Shel Silverstein",
+     "accept": [
+      "silverstein"
+     ]
+    },
+    {
+     "text": "This form of poetry from Japan has three lines with five, seven, and five syllables. Name this form.",
+     "ans": "haiku"
+    },
+    {
+     "text": "A humorous five-line poem with an A A B B A rhyme scheme, made popular by Edward Lear, is called this. Name this form.",
+     "ans": "limerick"
+    },
+    {
+     "text": "Two young lovers from the feuding Montague and Capulet families meet in Verona in this tragedy by William Shakespeare. Name this play.",
+     "ans": "Romeo and Juliet"
+    },
+    {
+     "text": "Puck, Oberon, Titania, and Bottom, whose head is turned into a donkey's, appear in this Shakespeare comedy set in a forest near Athens. Name this play.",
+     "ans": "A Midsummer Night's Dream",
+     "accept": [
+      "midsummer nights dream"
+     ]
+    },
+    {
+     "text": "Many of Shakespeare's plays were first performed at this round London theater built in 1599. Name this theater.",
+     "ans": "the Globe Theatre",
+     "accept": [
+      "globe",
+      "globe theater"
+     ]
+    },
+    {
+     "text": "Set in the town of Grover's Corners, New Hampshire, this 1938 play by Thornton Wilder uses a Stage Manager as its narrator. Name this play.",
+     "ans": "Our Town"
+    },
+    {
+     "text": "This American playwright wrote Death of a Salesman and The Crucible, a play about the Salem witch trials. Name him.",
+     "ans": "Arthur Miller",
+     "accept": [
+      "miller"
+     ]
+    },
+    {
+     "text": "Neil Simon wrote this comedy about two mismatched roommates, the messy Oscar Madison and the neat Felix Unger. Name this play.",
+     "ans": "The Odd Couple",
+     "accept": [
+      "odd couple"
+     ]
+    },
+    {
+     "text": "In 1936 Eugene O'Neill became the only American playwright ever to win this international prize for literature. Name this prize.",
+     "ans": "Nobel Prize",
+     "accept": [
+      "nobel prize in literature",
+      "nobel"
+     ]
+    },
+    {
+     "text": "In this short story by O. Henry, Della sells her hair to buy a watch chain while Jim sells his watch to buy her combs. Name this story.",
+     "ans": "The Gift of the Magi",
+     "accept": [
+      "gift of the magi"
+     ]
+    },
+    {
+     "text": "In this story by Washington Irving, a man falls asleep in the Catskill Mountains for twenty years and wakes up after the American Revolution. Name this story or its title character.",
+     "ans": "Rip Van Winkle"
+    },
+    {
+     "text": "Schoolteacher Ichabod Crane is chased by the Headless Horseman in this story by Washington Irving. Name this story.",
+     "ans": "The Legend of Sleepy Hollow",
+     "accept": [
+      "legend of sleepy hollow",
+      "sleepy hollow"
+     ]
+    },
+    {
+     "text": "In one of Aesop's fables, a slow but steady animal wins a race against a boastful hare. Name the slow animal.",
+     "ans": "tortoise",
+     "accept": [
+      "turtle"
+     ]
+    },
+    {
+     "text": "This giant lumberjack of American tall tales had a blue ox named Babe and supposedly dug the Grand Canyon by dragging his ax. Name him.",
+     "ans": "Paul Bunyan",
+     "accept": [
+      "bunyan"
+     ]
+    },
+    {
+     "text": "This cowboy of Texas tall tales was raised by coyotes and rode a tornado like a bucking horse. Name him.",
+     "ans": "Pecos Bill"
+    },
+    {
+     "text": "This steel-driving man of American folklore raced a steam-powered drill while building a railroad tunnel and won. Name him.",
+     "ans": "John Henry"
+    },
+    {
+     "text": "John Chapman, who planted apple trees across the Ohio River valley, is remembered by this nickname. Name this folk hero.",
+     "ans": "Johnny Appleseed",
+     "accept": [
+      "appleseed"
+     ]
+    },
+    {
+     "text": "In a Brothers Grimm tale, a brother and sister leave a trail of bread crumbs and find a house made of candy. Name the brother.",
+     "ans": "Hansel"
+    },
+    {
+     "text": "A sentence that gives a command, such as “Close the door,” is this type of sentence. Name this sentence type.",
+     "ans": "imperative",
+     "accept": [
+      "imperative sentence"
+     ]
+    },
+    {
+     "text": "“Because it was raining” has a subject and a verb but cannot stand alone as a sentence. Name this kind of clause.",
+     "ans": "dependent clause",
+     "accept": [
+      "subordinate clause",
+      "dependent",
+      "subordinate"
+     ]
+    },
+    {
+     "text": "This punctuation mark can join two independent clauses without a conjunction, as in “I studied hard; I passed the test.” Name this mark.",
+     "ans": "semicolon"
+    },
+    {
+     "text": "This punctuation mark shows possession, as in “the dog's bone,” and also replaces missing letters in contractions. Name this mark.",
+     "ans": "apostrophe"
+    },
+    {
+     "text": "In the sentence “She ran quickly to the store,” the word quickly tells how she ran. What part of speech is quickly?",
+     "ans": "adverb"
+    },
+    {
+     "text": "Words such as in, under, between, and during begin phrases that show how a noun relates to other words in a sentence. Name this part of speech.",
+     "ans": "preposition",
+     "accept": [
+      "prepositions"
+     ]
+    },
+    {
+     "text": "Spell the word that means needed or required. It has one C and two S's.",
+     "ans": "=necessary"
+    },
+    {
+     "text": "Spell the word for a building where books are kept for people to borrow. Many people mispronounce it by leaving out its first R.",
+     "ans": "=library"
+    },
+    {
+     "text": "Words like buzz, sizzle, and hiss imitate the sounds they describe. Name this literary device.",
+     "ans": "onomatopoeia"
+    },
+    {
+     "text": "Giving the reader hints about events that will happen later in a story is called this literary device. Name it.",
+     "ans": "foreshadowing"
+    },
+    {
+     "text": "The turning point of a story, when the tension reaches its highest point, is called this part of the plot. Name it.",
+     "ans": "climax"
+    },
+    {
+     "text": "Hot and cold, or early and late, are pairs of words with opposite meanings. Name this term for a word that means the opposite of another word.",
+     "ans": "antonym",
+     "accept": [
+      "antonyms"
+     ]
+    }
+   ],
+   "ah": [
+    {
+     "text": "This Italian Renaissance artist painted the ceiling of the Sistine Chapel and carved the marble statue David. Name him.",
+     "ans": "Michelangelo"
+    },
+    {
+     "text": "This artist filled notebooks with mirror writing and painted both The Last Supper and the Mona Lisa. Name this Italian Renaissance genius.",
+     "ans": "Leonardo da Vinci",
+     "accept": [
+      "da vinci",
+      "leonardo"
+     ]
+    },
+    {
+     "text": "This Dutch painter created The Starry Night while staying at a hospital in France and painted many sunflowers. Name him.",
+     "ans": "Vincent van Gogh",
+     "accept": [
+      "van gogh"
+     ]
+    },
+    {
+     "text": "This Spanish artist helped invent Cubism and painted Guernica to protest the bombing of a town during the Spanish Civil War. Name him.",
+     "ans": "Pablo Picasso",
+     "accept": [
+      "picasso"
+     ]
+    },
+    {
+     "text": "This Dutch master of light and shadow painted The Night Watch in 1642. Name this painter.",
+     "ans": "Rembrandt",
+     "accept": [
+      "rembrandt van rijn"
+     ]
+    },
+    {
+     "text": "This French painter's work Impression, Sunrise gave Impressionism its name, and he painted many water lilies in his garden at Giverny. Name him.",
+     "ans": "Claude Monet",
+     "accept": [
+      "monet"
+     ]
+    },
+    {
+     "text": "This German artist was famous for detailed woodcuts and engravings, such as his Rhinoceros, and for a drawing known as Praying Hands. Name him.",
+     "ans": "Albrecht Dürer",
+     "accept": [
+      "durer",
+      "albrecht durer"
+     ]
+    },
+    {
+     "text": "Nicknamed Jack the Dripper, this American artist made abstract paintings by dripping and pouring paint onto canvases laid on the floor. Name him.",
+     "ans": "Jackson Pollock",
+     "accept": [
+      "pollock"
+     ]
+    },
+    {
+     "text": "This American Impressionist who worked in Paris is best known for tender paintings of mothers and children, such as The Child's Bath. Name her.",
+     "ans": "Mary Cassatt",
+     "accept": [
+      "cassatt"
+     ]
+    },
+    {
+     "text": "This Pop artist made silkscreen prints of Campbell's soup cans and of Marilyn Monroe. Name him.",
+     "ans": "Andy Warhol",
+     "accept": [
+      "warhol"
+     ]
+    },
+    {
+     "text": "This Dutch artist painted grids of black lines filled with blocks of red, yellow, and blue. Name him.",
+     "ans": "Piet Mondrian",
+     "accept": [
+      "mondrian"
+     ]
+    },
+    {
+     "text": "This American realist painted Nighthawks, which shows a few people sitting in a brightly lit diner late at night. Name him.",
+     "ans": "Edward Hopper",
+     "accept": [
+      "hopper"
+     ]
+    },
+    {
+     "text": "This illustrator painted more than 300 covers for The Saturday Evening Post and a series called the Four Freedoms. Name him.",
+     "ans": "Norman Rockwell",
+     "accept": [
+      "rockwell"
+     ]
+    },
+    {
+     "text": "Line, shape, form, space, texture, value, and color are known by this name. Name these basic building blocks that artists use.",
+     "ans": "elements of art",
+     "accept": [
+      "art elements"
+     ]
+    },
+    {
+     "text": "Red, yellow, and blue are colors of this type, which cannot be made by mixing other colors together. Name this type of color.",
+     "ans": "primary colors",
+     "accept": [
+      "primary"
+     ]
+    },
+    {
+     "text": "Colors directly across from each other on the color wheel, such as red and green or blue and orange, are called this. Name this term.",
+     "ans": "complementary colors",
+     "accept": [
+      "complementary"
+     ]
+    },
+    {
+     "text": "In music, this Italian word tells performers to play loudly. Its opposite is piano. Name this term.",
+     "ans": "forte"
+    },
+    {
+     "text": "The speed of a piece of music, often measured in beats per minute, is called this. Name this musical element.",
+     "ans": "tempo"
+    },
+    {
+     "text": "This most decorative of the three Greek column styles has a capital carved with acanthus leaves. Name this order.",
+     "ans": "Corinthian"
+    },
+    {
+     "text": "The Parthenon in Athens was built with columns in this plain, sturdy Greek style. Name this order.",
+     "ans": "Doric"
+    },
+    {
+     "text": "This temple in Rome has a huge concrete dome with an open hole at the top called the oculus. Name this building.",
+     "ans": "Pantheon"
+    },
+    {
+     "text": "This American architect designed Fallingwater, a house built right over a waterfall in Pennsylvania. Name him.",
+     "ans": "Frank Lloyd Wright",
+     "accept": [
+      "wright"
+     ]
+    },
+    {
+     "text": "Frank Gehry designed this museum in Bilbao, Spain, famous for its curving titanium walls. It shares its name with a museum in New York. Name it.",
+     "ans": "Guggenheim Museum",
+     "accept": [
+      "guggenheim",
+      "guggenheim bilbao"
+     ]
+    },
+    {
+     "text": "This German architect founded the Bauhaus school of design in 1919. Name him.",
+     "ans": "Walter Gropius",
+     "accept": [
+      "gropius"
+     ]
+    },
+    {
+     "text": "Called the father of skyscrapers, this Chicago architect is famous for the idea that form follows function. Name him.",
+     "ans": "Louis Sullivan",
+     "accept": [
+      "sullivan"
+     ]
+    },
+    {
+     "text": "After the Great Fire of London in 1666, this English architect rebuilt Saint Paul's Cathedral. Name him.",
+     "ans": "Christopher Wren",
+     "accept": [
+      "wren"
+     ]
+    },
+    {
+     "text": "This Austrian child prodigy began composing at age five and later wrote the operas The Magic Flute and The Marriage of Figaro. Name him.",
+     "ans": "Wolfgang Amadeus Mozart",
+     "accept": [
+      "mozart"
+     ]
+    },
+    {
+     "text": "This German-born composer who worked in London wrote the oratorio Messiah, famous for its Hallelujah chorus. Name him.",
+     "ans": "George Frideric Handel",
+     "accept": [
+      "handel"
+     ]
+    },
+    {
+     "text": "This German composer kept writing music after he lost his hearing, including his Ninth Symphony with the Ode to Joy. Name him.",
+     "ans": "Ludwig van Beethoven",
+     "accept": [
+      "beethoven"
+     ]
+    },
+    {
+     "text": "This Baroque composer wrote the Brandenburg Concertos and spent many years as music director for churches in Leipzig, Germany. Name him.",
+     "ans": "Johann Sebastian Bach",
+     "accept": [
+      "bach",
+      "j s bach"
+     ]
+    },
+    {
+     "text": "This Russian composer wrote the music for the ballets Swan Lake and The Nutcracker, as well as the 1812 Overture. Name him.",
+     "ans": "Pyotr Ilyich Tchaikovsky",
+     "accept": [
+      "tchaikovsky"
+     ]
+    },
+    {
+     "text": "This French composer wrote Clair de Lune and is linked with Impressionism in music. Name him.",
+     "ans": "Claude Debussy",
+     "accept": [
+      "debussy"
+     ]
+    },
+    {
+     "text": "This German composer wrote The Ring of the Nibelung, a giant cycle of four operas. Name him.",
+     "ans": "Richard Wagner",
+     "accept": [
+      "wagner"
+     ]
+    },
+    {
+     "text": "This American composer wrote Appalachian Spring, which uses the Shaker tune Simple Gifts, and Fanfare for the Common Man. Name him.",
+     "ans": "Aaron Copland",
+     "accept": [
+      "copland",
+      "copeland"
+     ]
+    },
+    {
+     "text": "This American composer blended jazz and classical music in Rhapsody in Blue and wrote the opera Porgy and Bess. Name him.",
+     "ans": "George Gershwin",
+     "accept": [
+      "gershwin"
+     ]
+    },
+    {
+     "text": "This American composer and conductor wrote the music for West Side Story. Name him.",
+     "ans": "Leonard Bernstein",
+     "accept": [
+      "bernstein"
+     ]
+    },
+    {
+     "text": "Known as the King of Ragtime, this composer wrote “The Entertainer” and “Maple Leaf Rag.” Name him.",
+     "ans": "Scott Joplin",
+     "accept": [
+      "joplin"
+     ]
+    },
+    {
+     "text": "This film composer wrote the music for Star Wars, Jaws, and E.T. Name him.",
+     "ans": "John Williams",
+     "accept": [
+      "williams"
+     ]
+    },
+    {
+     "text": "This experimental composer wrote a piece called 4 minutes 33 seconds, during which the performer plays no notes at all. Name him.",
+     "ans": "John Cage",
+     "accept": [
+      "cage"
+     ]
+    },
+    {
+     "text": "Trumpets, trombones, French horns, and tubas belong to this family of instruments. Name this family.",
+     "ans": "brass",
+     "accept": [
+      "brass family"
+     ]
+    },
+    {
+     "text": "The oboe, clarinet, flute, and bassoon belong to this family of instruments, even though some are made of metal. Name this family.",
+     "ans": "woodwind",
+     "accept": [
+      "woodwinds",
+      "woodwind family"
+     ]
+    },
+    {
+     "text": "This stringed instrument with a round, drum-like body and usually five strings is a favorite in bluegrass music. Name it.",
+     "ans": "banjo"
+    },
+    {
+     "text": "This Kentucky-born musician, called the Father of Bluegrass, named the style after his band, the Blue Grass Boys. Name him.",
+     "ans": "Bill Monroe",
+     "accept": [
+      "monroe"
+     ]
+    },
+    {
+     "text": "This dancer, often called the mother of modern dance, performed barefoot in flowing tunics instead of ballet shoes. Name her.",
+     "ans": "Isadora Duncan",
+     "accept": [
+      "duncan"
+     ]
+    },
+    {
+     "text": "This choreographer created the dances for both West Side Story and Fiddler on the Roof on Broadway. Name him.",
+     "ans": "Jerome Robbins",
+     "accept": [
+      "robbins"
+     ]
+    },
+    {
+     "text": "Known for jazz hands, turned-in knees, and bowler hats, this choreographer created the dances for Chicago and the film Cabaret. Name him.",
+     "ans": "Bob Fosse",
+     "accept": [
+      "fosse"
+     ]
+    },
+    {
+     "text": "This tap dancer created the choreography for and starred in Bring in 'da Noise, Bring in 'da Funk on Broadway. Name him.",
+     "ans": "Savion Glover",
+     "accept": [
+      "glover"
+     ]
+    },
+    {
+     "text": "This Russian ballet star with the Ballets Russes was famous for amazing leaps and choreographed The Rite of Spring. Name him.",
+     "ans": "Vaslav Nijinsky",
+     "accept": [
+      "nijinsky"
+     ]
+    },
+    {
+     "text": "The king of the Greek gods, he ruled from Mount Olympus and hurled thunderbolts. Name this god, called Jupiter by the Romans.",
+     "ans": "Zeus"
+    },
+    {
+     "text": "This Greek goddess of wisdom sprang fully grown from the head of Zeus, and the city of Athens is named for her. Name her.",
+     "ans": "Athena",
+     "accept": [
+      "pallas athena",
+      "minerva"
+     ]
+    },
+    {
+     "text": "This Greek hero, a son of Zeus, completed twelve labors, including slaying the Nemean lion. Name him by his Greek name or his Roman name.",
+     "ans": "Heracles",
+     "accept": [
+      "hercules"
+     ]
+    },
+    {
+     "text": "This Greek god of the sea carried a three-pronged trident. Name him, called Neptune by the Romans.",
+     "ans": "Poseidon",
+     "accept": [
+      "neptune"
+     ]
+    },
+    {
+     "text": "This messenger of the gods wore winged sandals and was called Mercury by the Romans. Give his Greek name.",
+     "ans": "Hermes"
+    },
+    {
+     "text": "In Greek myth she opened a jar that released all the evils into the world, leaving only hope inside. Name her.",
+     "ans": "Pandora"
+    },
+    {
+     "text": "This Jewish holiday, the Festival of Lights, lasts eight nights and remembers the rededication of the Temple in Jerusalem. Name it.",
+     "ans": "Hanukkah",
+     "accept": [
+      "chanukah",
+      "hanukah"
+     ]
+    },
+    {
+     "text": "During this holy month, many Muslims fast from dawn to sunset. It ends with the festival of Eid al-Fitr. Name this month.",
+     "ans": "Ramadan"
+    },
+    {
+     "text": "This Hindu festival of lights celebrates the victory of light over darkness with small oil lamps called diyas. Name it.",
+     "ans": "Diwali",
+     "accept": [
+      "deepavali"
+     ]
+    },
+    {
+     "text": "This musical by Lin-Manuel Miranda uses hip-hop to tell the story of the Founding Father who appears on the ten-dollar bill. Name this musical.",
+     "ans": "Hamilton"
+    },
+    {
+     "text": "In this Rodgers and Hammerstein musical, the von Trapp children sing “Do-Re-Mi” with their governess, Maria. Name this musical.",
+     "ans": "The Sound of Music",
+     "accept": [
+      "sound of music"
+     ]
+    }
+   ],
+   "math": [
+    {
+     "text": "The equation seven plus zero equals seven shows this property of addition: adding zero does not change a number's value. Name this property.",
+     "ans": "identity property",
+     "accept": [
+      "additive identity",
+      "identity",
+      "additive identity property"
+     ],
+     "why": "Adding 0 leaves a number unchanged: a + 0 = a. Zero is the additive identity."
+    },
+    {
+     "text": "The equation three times four equals four times three shows that changing the order of the factors does not change the product. Name this property.",
+     "ans": "commutative property",
+     "accept": [
+      "commutative",
+      "commutative property of multiplication"
+     ],
+     "why": "Commutative means the order can change: a × b = b × a."
+    },
+    {
+     "text": "The equation two plus three, in parentheses, plus four equals two plus, in parentheses, three plus four shows that changing the grouping does not change the sum. Name this property.",
+     "ans": "associative property",
+     "accept": [
+      "associative",
+      "associative property of addition"
+     ],
+     "why": "Associative means the grouping can change: (a + b) + c = a + (b + c)."
+    },
+    {
+     "text": "Adding a number and its opposite, such as nine plus negative nine, always gives zero. Name this property.",
+     "ans": "inverse property",
+     "accept": [
+      "additive inverse",
+      "inverse",
+      "additive inverse property"
+     ],
+     "why": "A number plus its opposite (its additive inverse) is always 0."
+    },
+    {
+     "text": "In the equation c equals twelve n, c is the total cost of n tickets. Because the cost depends on the number of tickets, which variable, c or n, is the dependent variable?",
+     "ans": "c",
+     "why": "The dependent variable is the output that depends on the other one. The cost c depends on how many tickets n you buy."
+    },
+    {
+     "text": "A quadrilateral with exactly one pair of parallel sides is called this. Name this shape.",
+     "ans": "trapezoid",
+     "accept": [
+      "trapezium"
+     ],
+     "why": "A trapezoid has exactly one pair of parallel sides, called its bases."
+    },
+    {
+     "text": "A parallelogram with four right angles and four sides of equal length is called this special quadrilateral. Name it.",
+     "ans": "square",
+     "why": "A square is a rectangle (four right angles) and a rhombus (four equal sides) at the same time."
+    },
+    {
+     "text": "A parallelogram with four equal sides whose angles do not have to be right angles is called this. Name this shape.",
+     "ans": "rhombus",
+     "accept": [
+      "rhombi"
+     ],
+     "why": "A rhombus has four equal sides, but its angles don't have to be 90 degrees."
+    },
+    {
+     "text": "A polygon with eight sides, like a stop sign, is called this. Name it.",
+     "ans": "octagon",
+     "why": "The prefix octa- means eight, as in octopus."
+    },
+    {
+     "text": "The three interior angles of any triangle always add up to this many degrees. How many?",
+     "ans": "180",
+     "accept": [
+      "180 degrees"
+     ],
+     "why": "Every triangle's three angles add to 180 degrees."
+    },
+    {
+     "text": "This number is the only even prime number. Name it.",
+     "ans": "2",
+     "accept": [
+      "two"
+     ],
+     "why": "2 has exactly two factors, 1 and 2. Every other even number is also divisible by 2, so it has more than two factors."
+    },
+    {
+     "text": "Numbers like four, six, eight, and nine have more than two factors. What kind of numbers are these?",
+     "ans": "composite",
+     "accept": [
+      "composite numbers",
+      "composite number"
+     ],
+     "why": "Composite numbers have more than two factors. Primes have exactly two."
+    },
+    {
+     "text": "On the coordinate plane, the point zero comma zero, where the x-axis and the y-axis cross, has this special name. Name it.",
+     "ans": "origin",
+     "why": "The origin is the point (0, 0)."
+    },
+    {
+     "text": "In the expression seven x plus four, the number seven, which multiplies the variable, is called this. Name it.",
+     "ans": "coefficient",
+     "why": "A coefficient is the number multiplying a variable. The 4 is the constant."
+    },
+    {
+     "text": "In a data set, the value that appears most often is called this measure. Name it.",
+     "ans": "mode",
+     "why": "The mode is the most frequent value. The median is the middle and the mean is the average."
+    }
+   ]
+  }
+ }
+}

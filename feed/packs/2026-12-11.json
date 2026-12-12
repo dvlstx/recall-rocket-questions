@@ -1,0 +1,373 @@
+{
+ "id": "2026-12-11",
+ "title": "First pack: December 2026",
+ "qr": [
+  {
+   "cat": "sci",
+   "text": "This organelle has its own DNA, which humans inherit almost entirely from their mothers. Its inner membrane is folded into ridges called cristae, giving it more surface area for cellular respiration, the process that releases energy from glucose. Name this bean-shaped organelle often called the powerhouse of the cell.",
+   "ans": "mitochondria",
+   "accept": [
+    "mitochondrion",
+    "mitochondrias"
+   ],
+   "why": "Mitochondria release energy from food through cellular respiration."
+  },
+  {
+   "cat": "sci",
+   "text": "This process uses carbon dioxide and water as raw materials and gives off oxygen as a byproduct. Its light-dependent reactions happen in stacks of disks called thylakoids, and its overall equation is roughly the reverse of cellular respiration. Name this process plants use to turn sunlight into glucose.",
+   "ans": "photosynthesis",
+   "accept": [],
+   "why": "Photosynthesis: carbon dioxide + water + light energy → glucose + oxygen."
+  },
+  {
+   "cat": "sci",
+   "text": "Obsidian, a glassy black example of this rock type, forms when lava cools so quickly that crystals cannot grow. Granite is an example that cools slowly underground, giving it large crystals. Name this type of rock formed when magma or lava cools and hardens.",
+   "ans": "igneous rock",
+   "accept": [
+    "igneous",
+    "igneous rocks"
+   ],
+   "why": "Igneous rock forms from cooled magma (underground) or lava (at the surface)."
+  },
+  {
+   "cat": "sci",
+   "text": "Alfred Wegener argued in 1912 that the continents were once joined, pointing to fossils of the reptile Mesosaurus found in both South America and Africa. Name the supercontinent he proposed, whose name comes from Greek words meaning all and Earth.",
+   "ans": "Pangaea",
+   "accept": [
+    "Pangea"
+   ],
+   "why": "Wegener's idea of continental drift said the continents were once joined as Pangaea."
+  },
+  {
+   "cat": "sci",
+   "text": "This scientist built the first practical reflecting telescope and used a prism to show that white light is made of a spectrum of colors. His 1687 book, the Principia, described universal gravitation and three laws of motion. Name this English scientist who, in a famous story, was inspired by a falling apple.",
+   "ans": "Isaac Newton",
+   "accept": [
+    "Newton",
+    "Sir Isaac Newton"
+   ],
+   "why": "Isaac Newton described gravity and the three laws of motion."
+  },
+  {
+   "cat": "sci",
+   "text": "This kind of energy depends on an object's mass and speed, and doubling the speed makes this energy four times as large. A rolling bowling ball and a pitched baseball both have it. Name this energy of motion.",
+   "ans": "kinetic energy",
+   "accept": [
+    "kinetic"
+   ],
+   "why": "Kinetic energy is the energy of motion. Stored energy is potential energy."
+  },
+  {
+   "cat": "sci",
+   "text": "In a food web, these organisms make up the first trophic level. Phytoplankton fill this role in the ocean, and grasses fill it on a prairie. Name these organisms, such as plants, that make their own food instead of eating other organisms.",
+   "ans": "producers",
+   "accept": [
+    "producer",
+    "autotrophs",
+    "autotroph"
+   ],
+   "why": "Producers make their own food, usually by photosynthesis. Consumers eat other organisms."
+  },
+  {
+   "cat": "sci",
+   "text": "This planet's largest moon, Titan, is the only moon in the solar system with a thick atmosphere. The Cassini spacecraft orbited this planet from 2004 until 2017, when it was steered into the planet's atmosphere on purpose. Name this sixth planet from the Sun, famous for its bright rings.",
+   "ans": "Saturn",
+   "accept": [],
+   "why": "Saturn is the sixth planet. Its largest moon is Titan."
+  },
+  {
+   "cat": "sci",
+   "text": "These clouds often rise higher than jetliners fly and can spread out into a flat top shaped like a blacksmith's anvil. They bring lightning, hail, heavy rain, and sometimes tornadoes. Name these thunderstorm clouds whose name combines Latin words for heap and rain cloud.",
+   "ans": "cumulonimbus",
+   "accept": [
+    "cumulonimbus clouds",
+    "cumulonimbus cloud"
+   ],
+   "why": "Cumulonimbus clouds are tall thunderstorm clouds."
+  },
+  {
+   "cat": "ss",
+   "text": "This ruler's code of 282 laws was carved on a tall black stone pillar that now stands in the Louvre museum in Paris. The code includes the idea often summed up as an eye for an eye. Name this king of Babylon.",
+   "ans": "Hammurabi",
+   "accept": [
+    "Hammurapi",
+    "King Hammurabi"
+   ],
+   "why": "Hammurabi's Code is one of the oldest written sets of laws."
+  },
+  {
+   "cat": "ss",
+   "text": "Sumerian city-states such as Ur and Uruk grew up in this region, where people invented cuneiform writing. Its name comes from Greek words meaning land between the rivers. Name this region of the Fertile Crescent between the Tigris and Euphrates Rivers.",
+   "ans": "Mesopotamia",
+   "accept": [],
+   "why": "Mesopotamia lay between the Tigris and Euphrates Rivers in present-day Iraq."
+  },
+  {
+   "cat": "ss",
+   "text": "This network of trade routes carried goods, ideas, and religions such as Buddhism between China and the Mediterranean world. A German geographer named it in the 1800s after the most famous Chinese product carried along it. Name these trade routes.",
+   "ans": "Silk Road",
+   "accept": [
+    "Silk Roads",
+    "Silk Route",
+    "Silk Routes"
+   ],
+   "why": "The Silk Road linked China with Central Asia, the Middle East, and Europe."
+  },
+  {
+   "cat": "ss",
+   "text": "This teacher, who lived from about 551 to 479 BCE, taught that people should respect their parents and elders, a value called filial piety. His students collected his sayings in a book called the Analects. Name this Chinese philosopher.",
+   "ans": "Confucius",
+   "accept": [
+    "Kongzi",
+    "Kong Fuzi",
+    "Kong Qiu"
+   ],
+   "why": "Confucius taught respect, duty, and good government in ancient China."
+  },
+  {
+   "cat": "ss",
+   "text": "French soldiers found this stone slab in 1799. It carries the same decree written in hieroglyphs, Demotic script, and Greek, which allowed Jean-François Champollion to decode Egyptian hieroglyphs in 1822. Name this artifact, now in the British Museum.",
+   "ans": "Rosetta Stone",
+   "accept": [
+    "the Rosetta Stone"
+   ],
+   "why": "Because the Rosetta Stone repeats one message in three scripts, scholars could use the Greek to read the hieroglyphs."
+  },
+  {
+   "cat": "ss",
+   "text": "This branch of the United States government is described in Article Two of the Constitution. It includes the Vice President and departments such as the Department of State. Name this branch, headed by the President, that carries out and enforces the laws.",
+   "ans": "executive branch",
+   "accept": [
+    "executive",
+    "the executive"
+   ],
+   "why": "Legislative makes laws, executive carries them out, judicial interprets them."
+  },
+  {
+   "cat": "ss",
+   "text": "In economics, this word means the amount of a good or service that sellers are willing and able to offer at each price. Its law says that when the price of a good rises, sellers usually offer more of it. Name this word that is often paired with demand.",
+   "ans": "supply",
+   "accept": [],
+   "why": "Supply is how much sellers offer. Demand is how much buyers want."
+  },
+  {
+   "cat": "ss",
+   "text": "This imaginary line at zero degrees latitude runs through Ecuador, Kenya, and Indonesia. It divides Earth into the Northern and Southern Hemispheres. Name this line.",
+   "ans": "equator",
+   "accept": [
+    "the equator"
+   ],
+   "why": "The equator is 0° latitude. The prime meridian is 0° longitude."
+  },
+  {
+   "cat": "ss",
+   "text": "This Kentucky city grew up at the Falls of the Ohio, the only natural obstacle to boats on the Ohio River. It is home to Churchill Downs, where the Kentucky Derby is run each May. Name Kentucky's largest city.",
+   "ans": "Louisville",
+   "accept": [
+    "Louisville Kentucky"
+   ],
+   "why": "Louisville is Kentucky's largest city. Frankfort is the capital."
+  },
+  {
+   "cat": "ss",
+   "text": "The Aswan High Dam, finished in 1970, now controls this river's yearly floods. Those floods once left rich black soil along its banks, which led ancient Egyptians to call their land Kemet, or black land. Name this river that flows north for more than 4,000 miles to the Mediterranean Sea.",
+   "ans": "Nile River",
+   "accept": [
+    "Nile",
+    "the Nile"
+   ],
+   "why": "The Nile's floods made farming possible in ancient Egypt."
+  },
+  {
+   "cat": "la",
+   "text": "In this Newbery Medal novel set in Nazi-occupied Copenhagen in 1943, Annemarie Johansen helps her Jewish best friend Ellen Rosen escape. Annemarie carries a specially treated handkerchief to her Uncle Henrik's fishing boat so that German dogs cannot sniff out the people hidden aboard. Name this book by Lois Lowry.",
+   "ans": "Number the Stars",
+   "accept": [],
+   "why": "Number the Stars by Lois Lowry won the 1990 Newbery Medal."
+  },
+  {
+   "cat": "la",
+   "text": "In this 2012 novel by R. J. Palacio, August Pullman, a boy born with a facial difference, goes to school for the first time in fifth grade at Beecher Prep. His teacher Mr. Browne shares monthly precepts, starting with: when given the choice between being right or being kind, choose kind. Name this novel.",
+   "ans": "Wonder",
+   "accept": [],
+   "why": "Wonder by R. J. Palacio is about Auggie Pullman's first year at school."
+  },
+  {
+   "cat": "la",
+   "text": "In this 1961 Newbery Medal novel, a girl named Karana lives alone for years on an island off the coast of California after her people leave. She tames a wild dog she names Rontu. Name this book by Scott O'Dell.",
+   "ans": "Island of the Blue Dolphins",
+   "accept": [
+    "The Island of the Blue Dolphins"
+   ],
+   "why": "Island of the Blue Dolphins is based on a real woman who lived alone on San Nicolas Island."
+  },
+  {
+   "cat": "la",
+   "text": "This author, born Samuel Clemens, took his pen name from a riverboat call meaning water two fathoms deep. One of his characters tricks his friends into whitewashing a fence for him. Name this author of The Adventures of Tom Sawyer and Adventures of Huckleberry Finn.",
+   "ans": "Mark Twain",
+   "accept": [
+    "Twain",
+    "Samuel Clemens",
+    "Samuel Langhorne Clemens"
+   ],
+   "why": "Mark Twain was the pen name of Samuel Clemens."
+  },
+  {
+   "cat": "la",
+   "text": "This figure of speech gives human qualities to animals, objects, or ideas, as in the sentences the wind whispered through the trees and the old car groaned up the hill. Name this kind of figurative language.",
+   "ans": "personification",
+   "accept": [],
+   "why": "Personification gives human actions or feelings to something that isn't human."
+  },
+  {
+   "cat": "la",
+   "text": "Tongue twisters such as Peter Piper picked a peck of pickled peppers depend on this sound device. Name this repetition of the same beginning consonant sound in nearby words.",
+   "ans": "alliteration",
+   "accept": [],
+   "why": "Alliteration repeats beginning consonant sounds."
+  },
+  {
+   "cat": "la",
+   "text": "Spell the word that means a strong, regular, repeated pattern of sound or movement, like the beat a drummer keeps. This six-letter word from Greek has no vowels other than Y.",
+   "ans": "=rhythm",
+   "accept": [],
+   "why": "Rhythm is spelled R-H-Y-T-H-M."
+  },
+  {
+   "cat": "la",
+   "text": "In this 1937 novel, Bilbo Baggins is hired by thirteen dwarves led by Thorin Oakenshield to help win back treasure guarded by the dragon Smaug in the Lonely Mountain. Name this book by J. R. R. Tolkien, which is subtitled There and Back Again.",
+   "ans": "The Hobbit",
+   "accept": [
+    "Hobbit",
+    "There and Back Again"
+   ],
+   "why": "The Hobbit came before Tolkien's The Lord of the Rings."
+  },
+  {
+   "cat": "ah",
+   "text": "This American artist painted huge close-up views of flowers, such as Jimson Weed, and spent much of her later life in New Mexico, where she painted sun-bleached animal skulls against the desert sky. Name this painter often called the Mother of American Modernism.",
+   "ans": "Georgia O'Keeffe",
+   "accept": [
+    "O'Keeffe",
+    "Georgia OKeeffe",
+    "O'Keefe",
+    "Georgia O'Keefe"
+   ],
+   "why": "Georgia O'Keeffe is known for giant flowers and New Mexico landscapes."
+  },
+  {
+   "cat": "ah",
+   "text": "This Mexican painter made about 55 self-portraits, often showing monkeys, parrots, and her joined eyebrows. She was married to the muralist Diego Rivera and lived in the Blue House in Coyoacán, now a museum. Name this artist.",
+   "ans": "Frida Kahlo",
+   "accept": [
+    "Kahlo",
+    "Frida"
+   ],
+   "why": "Frida Kahlo is famous for bold, colorful self-portraits."
+  },
+  {
+   "cat": "ah",
+   "text": "This Italian Baroque composer and violinist was nicknamed the Red Priest because of his red hair. He wrote a set of four violin concertos, each describing a different time of year. Name this composer of The Four Seasons.",
+   "ans": "Antonio Vivaldi",
+   "accept": [
+    "Vivaldi"
+   ],
+   "why": "Antonio Vivaldi composed The Four Seasons."
+  },
+  {
+   "cat": "ah",
+   "text": "These large copper drums, also called kettledrums, can be tuned to exact pitches using foot pedals. Name these percussion instruments found at the back of nearly every symphony orchestra.",
+   "ans": "timpani",
+   "accept": [
+    "kettledrums",
+    "kettle drums",
+    "kettledrum",
+    "timpanis",
+    "tympani"
+   ],
+   "why": "Timpani are tuned drums in the percussion family."
+  },
+  {
+   "cat": "ah",
+   "text": "This portrait was painted by Leonardo da Vinci in the early 1500s and now hangs behind protective glass in the Louvre in Paris. Its subject is thought to be Lisa Gherardini, and it is famous for her mysterious smile. Name this painting.",
+   "ans": "Mona Lisa",
+   "accept": [
+    "La Gioconda",
+    "the Mona Lisa",
+    "La Joconde"
+   ],
+   "why": "The Mona Lisa by Leonardo da Vinci is in the Louvre."
+  },
+  {
+   "cat": "ah",
+   "text": "In theater, this term names the part of the stage farthest from the audience. Old stages often sloped upward toward the back, so an actor walking away from the audience really did walk uphill. Name this stage direction, the opposite of downstage.",
+   "ans": "upstage",
+   "accept": [
+    "up stage"
+   ],
+   "why": "Upstage is away from the audience. Downstage is toward it."
+  },
+  {
+   "cat": "ah",
+   "text": "This Gorgon had snakes for hair, and anyone who looked straight at her turned to stone. The hero Perseus cut off her head while watching her reflection in a polished shield, and the winged horse Pegasus sprang from her body. Name this monster from Greek mythology.",
+   "ans": "Medusa",
+   "accept": [],
+   "why": "Perseus defeated Medusa by looking at her reflection."
+  },
+  {
+   "cat": "ah",
+   "text": "In this ballet, first performed in Saint Petersburg in 1892, a girl named Clara, called Marie in some versions, gets a Christmas gift that comes to life and battles the Mouse King. Its music includes the Dance of the Sugar Plum Fairy. Name this ballet by Pyotr Ilyich Tchaikovsky.",
+   "ans": "The Nutcracker",
+   "accept": [
+    "Nutcracker"
+   ],
+   "why": "The Nutcracker is Tchaikovsky's famous holiday ballet."
+  },
+  {
+   "cat": "math",
+   "text": "This irrational number is the ratio of any circle's circumference to its diameter. Its decimal begins 3.14159 and never ends or repeats, and it is celebrated every March 14. Name this number written with a Greek letter.",
+   "ans": "pi",
+   "accept": [],
+   "why": "Pi = circumference ÷ diameter ≈ 3.14."
+  },
+  {
+   "cat": "math",
+   "text": "Two numbers whose product is 1 are this kind of pair, for example three fourths and four thirds. Dividing by a fraction is the same as multiplying by this number. Name this term, also called the multiplicative inverse.",
+   "ans": "reciprocal",
+   "accept": [
+    "reciprocals",
+    "multiplicative inverse"
+   ],
+   "why": "To find a reciprocal, flip the fraction: 3/4 → 4/3."
+  },
+  {
+   "cat": "math",
+   "text": "In the expression 4x plus 7, the letter x is this kind of symbol, which stands for a number that is unknown or can change. Name this term.",
+   "ans": "variable",
+   "accept": [
+    "variables"
+   ],
+   "why": "A variable is a letter that stands for a number."
+  },
+  {
+   "cat": "math",
+   "text": "For a rectangular prism, this measurement is found by multiplying length times width times height, and it is measured in cubic units. Name this measure of the space inside a three-dimensional figure.",
+   "ans": "volume",
+   "accept": [],
+   "why": "Volume of a rectangular prism = length × width × height."
+  }
+ ],
+ "decks": [
+  {
+   "subject": "ela",
+   "id": "books-authors",
+   "name": "Books & authors",
+   "desc": "Who wrote it? Award winners and classics",
+   "ask": "d",
+   "rev": 0.3,
+   "pd": "Who wrote {t}?",
+   "pt": "Which book did {d} write?",
+   "items": "Holes | Louis Sachar\nThe Giver | Lois Lowry | #lowry\nNumber the Stars | Lois Lowry | #lowry\nHatchet | Gary Paulsen\nBridge to Terabithia | Katherine Paterson\nA Wrinkle in Time | Madeleine L'Engle\nWonder | R. J. Palacio\nIsland of the Blue Dolphins | Scott O'Dell\nWhere the Red Fern Grows | Wilson Rawls\nCharlotte's Web | E. B. White\nThe One and Only Ivan | Katherine Applegate\nThe Lion, the Witch and the Wardrobe | C. S. Lewis\nThe Hobbit | J. R. R. Tolkien\nTuck Everlasting | Natalie Babbitt\nBecause of Winn-Dixie | Kate DiCamillo\nThe Phantom Tollbooth | Norton Juster\nEsperanza Rising | Pam Muñoz Ryan\nManiac Magee | Jerry Spinelli\nNew Kid | Jerry Craft\nShiloh | Phyllis Reynolds Naylor\nRoll of Thunder, Hear My Cry | Mildred D. Taylor\nOut of My Mind | Sharon M. Draper\nThe Wild Robot | Peter Brown\nTreasure Island | Robert Louis Stevenson\nThe Secret Garden | Frances Hodgson Burnett\nAlice's Adventures in Wonderland | Lewis Carroll"
+  }
+ ]
+}
