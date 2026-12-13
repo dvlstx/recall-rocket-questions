@@ -1,0 +1,403 @@
+{
+ "id": "2026-12-13",
+ "title": "Week of December 13, 2026",
+ "qr": [
+  {
+   "cat": "sci",
+   "text": "These tiny structures are made of RNA and protein, and some of them stud the rough endoplasmic reticulum, which gets its bumpy look from them. Unlike most organelles, they have no membrane, and they are found in every living cell, from bacteria to humans. Name these cell structures where proteins are made.",
+   "ans": "ribosomes",
+   "accept": [
+    "ribosome"
+   ],
+   "why": "Ribosomes build proteins by linking amino acids together."
+  },
+  {
+   "cat": "sci",
+   "text": "This type of rock forms through compaction and cementation, as layers of sand, mud, and shells are pressed together over long periods of time. Sandstone, shale, and limestone are examples, and it is the rock type most likely to contain fossils. Name this type of rock that forms in layers from bits of other rock and once-living things.",
+   "ans": "sedimentary rock",
+   "accept": [
+    "sedimentary",
+    "sedimentary rocks"
+   ],
+   "why": "Sedimentary rock forms when layers of sediment are pressed and cemented together."
+  },
+  {
+   "cat": "sci",
+   "text": "Slow convection currents in this layer of Earth are thought to help move the tectonic plates above it. It is Earth's thickest layer and makes up most of the planet's volume, and its rock is solid but flows very slowly, like extremely thick putty. Name this layer of Earth that lies between the crust and the core.",
+   "ans": "mantle",
+   "accept": [
+    "the mantle",
+    "Earth's mantle"
+   ],
+   "why": "The mantle lies between the crust and the core and is Earth's thickest layer."
+  },
+  {
+   "cat": "sci",
+   "text": "Dew forming on grass on a cool morning and droplets appearing on the outside of a glass of ice water are both examples of this process. In the water cycle, it is how clouds form high in the sky. Name this process in which water vapor cools and changes into liquid water.",
+   "ans": "condensation",
+   "accept": [],
+   "why": "Condensation is the change from gas to liquid, the opposite of evaporation."
+  },
+  {
+   "cat": "sci",
+   "text": "Galileo discovered this planet's four largest moons in 1610, including Ganymede, the largest moon in the solar system, and Europa, which has an ocean under its icy crust. A giant storm on this planet, called the Great Red Spot, is wider than Earth. Name this fifth planet from the Sun, the largest planet in our solar system.",
+   "ans": "Jupiter",
+   "accept": [],
+   "why": "Jupiter is the largest planet. Its moon Ganymede is the largest moon in the solar system."
+  },
+  {
+   "cat": "sci",
+   "text": "This scientist named one of the elements she discovered, polonium, after her home country of Poland, and she also discovered radium. She was the first woman to win a Nobel Prize and is the only person to win Nobel Prizes in two different sciences, physics and chemistry. Name this pioneer in the study of radioactivity.",
+   "ans": "Marie Curie",
+   "accept": [
+    "Curie",
+    "Madame Curie",
+    "Marie Sklodowska Curie",
+    "Maria Sklodowska"
+   ],
+   "why": "Marie Curie won the 1903 Nobel Prize in Physics and the 1911 Nobel Prize in Chemistry."
+  },
+  {
+   "cat": "sci",
+   "text": "This force is the reason you can warm your hands by rubbing them together, and it is why a soccer ball rolling across grass eventually stops. Bicycle brakes work by increasing it, and oil in an engine reduces it. Name this force that opposes motion between two surfaces that touch.",
+   "ans": "friction",
+   "accept": [],
+   "why": "Friction acts against motion between surfaces and turns some motion energy into heat."
+  },
+  {
+   "cat": "sci",
+   "text": "In humans, one pair of these structures, called X and Y, helps decide whether a baby is a boy or a girl. They are made of DNA tightly coiled around proteins, and they become easy to see under a microscope when a cell divides. Name these threadlike structures in the nucleus, of which most human cells have 46, or 23 pairs.",
+   "ans": "chromosomes",
+   "accept": [
+    "chromosome"
+   ],
+   "why": "Chromosomes carry genes. Most human body cells have 23 pairs."
+  },
+  {
+   "cat": "sci",
+   "text": "Mushrooms, molds, many bacteria, and earthworms fill this role in an ecosystem. Without them, dead leaves and animal remains would pile up, and the nutrients locked inside would never return to the soil. Name these organisms that break down dead plants and animals.",
+   "ans": "decomposers",
+   "accept": [
+    "decomposer"
+   ],
+   "why": "Decomposers break down dead matter and return nutrients to the soil."
+  },
+  {
+   "cat": "sci",
+   "text": "The English scientist James Chadwick discovered this particle in 1932. It has about the same mass as a proton, and atoms of the same element with different numbers of these particles are called isotopes. Name this particle in an atom's nucleus that has no electric charge.",
+   "ans": "neutron",
+   "accept": [
+    "neutrons"
+   ],
+   "why": "Neutrons are neutral particles in the nucleus. Protons are positive and electrons are negative."
+  },
+  {
+   "cat": "ss",
+   "text": "Ancient Egyptians cut the stems of this tall reed that grew along the Nile, laid the strips crosswise in layers, and pressed and dried them to make sheets for writing. These sheets could be glued together into long scrolls, and the English word paper comes from this plant's name. Name this plant and the writing material made from it.",
+   "ans": "papyrus",
+   "accept": [
+    "papyri"
+   ],
+   "why": "Egyptians made a paper-like writing material from the papyrus reed."
+  },
+  {
+   "cat": "ss",
+   "text": "Boys in this Greek city-state left home at about age seven to begin harsh military training, and enslaved workers called helots did most of the farming. In 480 BCE its king Leonidas led a small force, including 300 of its soldiers, against the Persian army at Thermopylae. Name this warrior city-state, the great rival of Athens.",
+   "ans": "Sparta",
+   "accept": [
+    "Lacedaemon"
+   ],
+   "why": "Sparta was a Greek city-state built around its army."
+  },
+  {
+   "cat": "ss",
+   "text": "Born Octavian, this ruler was the grandnephew and adopted heir of Julius Caesar. He defeated Mark Antony and Cleopatra at the Battle of Actium in 31 BCE, and later the Roman Senate gave him the title by which he is best known. Name this first emperor of Rome, for whom the month of August is named.",
+   "ans": "Augustus",
+   "accept": [
+    "Augustus Caesar",
+    "Octavian",
+    "Caesar Augustus",
+    "Octavius"
+   ],
+   "why": "Augustus, once called Octavian, became Rome's first emperor."
+  },
+  {
+   "cat": "ss",
+   "text": "In 1324 this ruler made a pilgrimage to Mecca with thousands of followers and camels loaded with gold. He gave away so much gold in Cairo that its value there dropped for years, and he brought scholars and builders back to Timbuktu. Name this emperor of Mali, often called one of the richest people in history.",
+   "ans": "Mansa Musa",
+   "accept": [
+    "Musa",
+    "Musa I",
+    "Musa Keita"
+   ],
+   "why": "Mansa Musa's 1324 pilgrimage made Mali famous for its wealth."
+  },
+  {
+   "cat": "ss",
+   "text": "This mountaintop site is thought to have been built in the 1400s as an estate for the emperor Pachacuti. Its stone walls fit together tightly without any mortar, and the American explorer Hiram Bingham brought it to world attention in 1911. Name this Inca citadel high in the Andes Mountains of Peru.",
+   "ans": "Machu Picchu",
+   "accept": [
+    "Machu Pichu"
+   ],
+   "why": "Machu Picchu is a famous Inca site in the Andes of Peru."
+  },
+  {
+   "cat": "ss",
+   "text": "According to legend, this city was founded where people saw an eagle perched on a cactus. Its farmers grew crops on floating gardens called chinampas, and causeways connected it to the shore of Lake Texcoco. Name this island capital of the Aztec Empire, on whose ruins Mexico City was built.",
+   "ans": "Tenochtitlan",
+   "accept": [
+    "Tenochtitlán",
+    "Tenochtitlan Mexico"
+   ],
+   "why": "Tenochtitlan was the Aztec capital. Mexico City stands on its site today."
+  },
+  {
+   "cat": "ss",
+   "text": "This religious teacher was born a prince named Siddhartha Gautama in what is now Nepal. After seeing old age, sickness, and death, he left his palace, and he is said to have reached enlightenment while meditating under a fig tree, later called the Bodhi tree. Name this founder of Buddhism, whose title means the awakened one.",
+   "ans": "Buddha",
+   "accept": [
+    "the Buddha",
+    "Siddhartha Gautama",
+    "Siddhartha",
+    "Gautama Buddha",
+    "Gautama"
+   ],
+   "why": "Siddhartha Gautama became known as the Buddha and founded Buddhism."
+  },
+  {
+   "cat": "ss",
+   "text": "This city on the Kentucky River was picked as the state capital in 1792, the year Kentucky became a state. Its name is said to come from Frank's Ford, a river crossing named for a pioneer. Name this city, the capital of Kentucky.",
+   "ans": "Frankfort",
+   "accept": [
+    "Frankfort Kentucky"
+   ],
+   "why": "Frankfort, on the Kentucky River, has been Kentucky's capital since 1792."
+  },
+  {
+   "cat": "ss",
+   "text": "This Kentucky landmark became a national park in 1941 and a World Heritage Site in 1981. Explorers have mapped more than 400 miles of its passages, carved out of limestone by underground water, making it the longest known cave system in the world. Name this cave in south central Kentucky.",
+   "ans": "Mammoth Cave",
+   "accept": [
+    "Mammoth Cave National Park"
+   ],
+   "why": "Mammoth Cave in Kentucky is the world's longest known cave system."
+  },
+  {
+   "cat": "ss",
+   "text": "This body is set up by Article Three of the Constitution. In the 1803 case Marbury versus Madison, Chief Justice John Marshall said it could strike down laws that go against the Constitution, a power called judicial review. Name this highest court in the United States, which has nine justices.",
+   "ans": "Supreme Court",
+   "accept": [
+    "United States Supreme Court",
+    "U.S. Supreme Court",
+    "US Supreme Court"
+   ],
+   "why": "The Supreme Court heads the judicial branch and decides whether laws follow the Constitution."
+  },
+  {
+   "cat": "la",
+   "text": "In this 1979 Newbery Medal novel, sixteen heirs gather to hear the will of a millionaire who says one of them is responsible for his death, and they are split into pairs and given strange word clues. A sharp, shin-kicking girl named Turtle Wexler solves the puzzle. Name this mystery by Ellen Raskin.",
+   "ans": "The Westing Game",
+   "accept": [
+    "Westing Game"
+   ],
+   "why": "The Westing Game by Ellen Raskin won the 1979 Newbery Medal."
+  },
+  {
+   "cat": "la",
+   "text": "In this 2004 Newbery Medal novel, a small mouse with very large ears is sent to the castle dungeon for falling in love with Princess Pea and for reading books. He later goes back down to rescue her from the rat Roscuro and the servant girl Miggery Sow. Name this book by Kate DiCamillo.",
+   "ans": "The Tale of Despereaux",
+   "accept": [
+    "Tale of Despereaux",
+    "Despereaux"
+   ],
+   "why": "The Tale of Despereaux by Kate DiCamillo won the 2004 Newbery Medal."
+  },
+  {
+   "cat": "la",
+   "text": "Sentences such as I've told you a million times and this backpack weighs a ton use this figure of speech. It is not meant to be taken literally, and tall tales use it constantly. Name this kind of figurative language that uses huge exaggeration for effect.",
+   "ans": "hyperbole",
+   "accept": [],
+   "why": "Hyperbole is deliberate exaggeration, like saying you could eat a horse."
+  },
+  {
+   "cat": "la",
+   "text": "In one story, this trickster buys all the stories in the world from the Sky God by capturing a python, a leopard, and a swarm of hornets. He comes from the folk tales of the Ashanti people of Ghana, and his stories traveled to the Caribbean and the Americas. Name this clever spider of West African folklore.",
+   "ans": "Anansi",
+   "accept": [
+    "Ananse",
+    "Kwaku Anansi",
+    "Anansi the Spider",
+    "Aunt Nancy"
+   ],
+   "why": "Anansi is a spider trickster from Ashanti folk tales in Ghana."
+  },
+  {
+   "cat": "la",
+   "text": "This poet rarely left her family's home in Amherst, Massachusetts, and only about ten of her almost eighteen hundred poems were published while she was alive. Her poems often use dashes and short lines, as in Hope is the thing with feathers and Because I could not stop for Death. Name this American poet.",
+   "ans": "Emily Dickinson",
+   "accept": [
+    "Dickinson"
+   ],
+   "why": "Emily Dickinson wrote almost 1,800 poems, but very few were published in her lifetime."
+  },
+  {
+   "cat": "la",
+   "text": "Spell the word that means to divide or set apart, as in please separate the recycling from the trash. People often misspell it with an E in the middle, so remember that there is a rat in this word.",
+   "ans": "=separate",
+   "accept": [],
+   "why": "Separate is spelled S-E-P-A-R-A-T-E."
+  },
+  {
+   "cat": "la",
+   "text": "The memory word FANBOYS lists the seven coordinating kinds of this part of speech: for, and, nor, but, or, yet, and so. Words like because, although, and while are subordinating ones. Name this part of speech that joins words, phrases, or clauses.",
+   "ans": "conjunction",
+   "accept": [
+    "conjunctions"
+   ],
+   "why": "Conjunctions join words or groups of words. FANBOYS lists the coordinating ones."
+  },
+  {
+   "cat": "la",
+   "text": "In this 1904 play by J. M. Barrie, Wendy Darling and her brothers fly to Neverland, where they meet the Lost Boys and the fairy Tinker Bell. The villain, Captain Hook, fears a crocodile that swallowed a ticking clock. Name this play about a boy who never grows up.",
+   "ans": "Peter Pan",
+   "accept": [
+    "Peter Pan, or the Boy Who Wouldn't Grow Up",
+    "Peter and Wendy"
+   ],
+   "why": "Peter Pan was first performed as a play in London in 1904."
+  },
+  {
+   "cat": "ah",
+   "text": "This Dutch painter spent his life in the city of Delft and is known for quiet indoor scenes lit by soft light from a window, such as The Milkmaid. Fewer than forty paintings are thought to be his, and his most famous shows a girl looking over her shoulder wearing a blue and yellow turban. Name this painter of Girl with a Pearl Earring.",
+   "ans": "Johannes Vermeer",
+   "accept": [
+    "Vermeer",
+    "Jan Vermeer"
+   ],
+   "why": "Johannes Vermeer of Delft painted Girl with a Pearl Earring."
+  },
+  {
+   "cat": "ah",
+   "text": "This French painter spent about two years on a huge painting of people relaxing in a park on an island in the Seine River, which now hangs in the Art Institute of Chicago. Instead of mixing paints, he covered the canvas with tiny dots of pure color that blend in the viewer's eye. Name this artist who developed pointillism and painted A Sunday on La Grande Jatte.",
+   "ans": "Georges Seurat",
+   "accept": [
+    "Seurat"
+   ],
+   "why": "Georges Seurat created pointillism, painting with tiny dots of color."
+  },
+  {
+   "cat": "ah",
+   "text": "This composer was born near Warsaw in 1810 and spent most of his adult life in Paris. Nearly all of his music was written for solo piano, including nocturnes, polonaises, and mazurkas inspired by the dances of his homeland. Name this Polish composer of the Minute Waltz.",
+   "ans": "Frédéric Chopin",
+   "accept": [
+    "Chopin",
+    "Frederic Chopin",
+    "Fryderyk Chopin"
+   ],
+   "why": "Frédéric Chopin was a Polish composer known for his piano music."
+  },
+  {
+   "cat": "ah",
+   "text": "Yo-Yo Ma is the most famous player of this instrument, and Johann Sebastian Bach wrote six suites for it alone. The player sits and holds it between the knees, resting it on the floor on a metal spike called an endpin. Name this large member of the string family, bigger than a viola but smaller than a double bass.",
+   "ans": "cello",
+   "accept": [
+    "violoncello",
+    "cellos"
+   ],
+   "why": "The cello is a large string instrument played sitting down."
+  },
+  {
+   "cat": "ah",
+   "text": "In written music, this Italian term is often shown as a long sideways V that opens up to the right, and its opposite is decrescendo or diminuendo. Its name comes from an Italian word meaning growing. Name this musical term that means gradually getting louder.",
+   "ans": "crescendo",
+   "accept": [
+    "crescendos"
+   ],
+   "why": "Crescendo means gradually louder. Decrescendo means gradually softer."
+  },
+  {
+   "cat": "ah",
+   "text": "This building on the Yamuna River in Agra, India, was ordered by the Mughal emperor Shah Jahan in the 1600s. Its white marble is inlaid with colored stones in flower patterns, and four tall towers called minarets stand at the corners of its platform. Name this tomb Shah Jahan built in memory of his wife Mumtaz Mahal.",
+   "ans": "Taj Mahal",
+   "accept": [
+    "the Taj Mahal",
+    "Taj"
+   ],
+   "why": "The Taj Mahal is a marble tomb in Agra, India, built by Shah Jahan for his wife."
+  },
+  {
+   "cat": "ah",
+   "text": "This god spoke through his priestess, the Pythia, at his famous oracle at Delphi. He was the god of music, poetry, healing, and prophecy, often shown with a lyre, and he kept the same name when the Romans adopted him. Name this Greek god of the sun, the twin brother of Artemis.",
+   "ans": "Apollo",
+   "accept": [
+    "Apollon"
+   ],
+   "why": "Apollo, god of music and the sun, was the twin of Artemis."
+  },
+  {
+   "cat": "ah",
+   "text": "During this holiday celebrated in Mexico on November first and second, families build home altars called ofrendas with photographs, favorite foods, and bright orange marigolds. People also decorate graves and make colorful sugar skulls. Name this holiday that honors and remembers loved ones who have died.",
+   "ans": "Day of the Dead",
+   "accept": [
+    "Día de los Muertos",
+    "Dia de los Muertos",
+    "Día de Muertos",
+    "Dia de Muertos"
+   ],
+   "why": "Día de los Muertos honors family members who have died."
+  },
+  {
+   "cat": "math",
+   "text": "Two is the only even number of this kind, and the number one is not this kind or composite. Euclid proved more than two thousand years ago that there are infinitely many of them. Name this kind of whole number greater than one whose only factors are one and itself.",
+   "ans": "prime number",
+   "accept": [
+    "prime",
+    "primes",
+    "prime numbers"
+   ],
+   "why": "A prime number has exactly two factors: 1 and itself."
+  },
+  {
+   "cat": "math",
+   "text": "For a rectangle, this measurement equals two times the length plus two times the width, and for a square it is four times the side length. It is measured in units like feet, not square feet. Name this distance around the outside of a shape.",
+   "ans": "perimeter",
+   "accept": [
+    "perimeters"
+   ],
+   "why": "Perimeter is the distance around a figure. Area is the space inside it."
+  },
+  {
+   "cat": "math",
+   "text": "This property lets you find 6 times 23 mentally by thinking 6 times 20 plus 6 times 3. In algebra, it says that a times the sum of b and c equals a times b plus a times c. Name this property that lets you multiply a number by each part of a sum.",
+   "ans": "distributive property",
+   "accept": [
+    "distributive",
+    "distributive law",
+    "distributive property of multiplication"
+   ],
+   "why": "Distributive property: a times b plus c equals ab plus ac."
+  },
+  {
+   "cat": "math",
+   "text": "This comparison of two quantities can be written three ways: with the word to, with a colon, or as a fraction. If a class has 12 girls and 15 boys, this comparison of girls to boys is 12 to 15, which simplifies to 4 to 5. Name this term for a comparison of two numbers by division.",
+   "ans": "ratio",
+   "accept": [
+    "ratios"
+   ],
+   "why": "A ratio compares two quantities, like 4 to 5 or 4:5."
+  }
+ ],
+ "decks": [
+  {
+   "subject": "ss",
+   "id": "greek-roman-gods",
+   "name": "Greek & Roman gods",
+   "desc": "Greek gods and goddesses and their Roman names",
+   "ask": "d",
+   "rev": 0.4,
+   "pd": "What did the Romans call the Greek god or goddess {t}?",
+   "pt": "{d} is the Roman name for which Greek god or goddess?",
+   "items": "Zeus | Jupiter\nHera | Juno\nPoseidon | Neptune\nHades | Pluto\nAthena | Minerva\nAres | Mars\nAphrodite | Venus\nHermes | Mercury\nArtemis | Diana\nHephaestus | Vulcan\nDemeter | Ceres\nDionysus | Bacchus\nHestia | Vesta\nEros | Cupid\nPersephone | Proserpina\nCronus | Saturn"
+  }
+ ]
+}
